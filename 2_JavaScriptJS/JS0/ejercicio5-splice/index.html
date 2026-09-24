@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>splice() - Ejercicio 5</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <button id="scrollTopBtn" class="scroll-top" onclick="scrollToTop()">⬆</button>
+
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <a href="../index.html" class="back">← Volver al menú</a>
+                <button id="themeToggle" class="theme-btn" onclick="toggleTheme()">🌙</button>
+            </div>
+            <h1>5. splice()</h1>
+            <p>Agrega, elimina o reemplaza elementos en un array</p>
+        </header>
+
+        <main>
+            <div class="exercise-item">
+                <h3>Eliminar letras</h3>
+                <p class="description">Elimina dos elementos desde la posición 1</p>
+                <div class="input-group">
+                    <div class="array-display">
+                        <span>Letras: </span>
+                        <span id="letrasDisplay">[A, B, C, D, E, F]</span>
+                    </div>
+                    <button onclick="eliminarLetras()">Eliminar Letras</button>
+                    <button onclick="resetearLetras()" class="btn-reset">Resetear</button>
+                </div>
+                <div class="result" id="result-1"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3>Insertar nombre</h3>
+                <p class="description">Inserta un nuevo nombre en la segunda posición</p>
+                <div class="input-group">
+                    <input type="text" id="nombreInsertar" placeholder="Nombre" value="Carlos">
+                    <button onclick="insertarNombre()">Insertar</button>
+                    <button onclick="resetearNombres()" class="btn-reset">Resetear</button>
+                </div>
+                <div class="result" id="result-2"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3>Reemplazar elementos</h3>
+                <p class="description">Reemplaza dos elementos por otros nuevos</p>
+                <div class="input-group">
+                    <input type="text" id="reemplazo1" placeholder="Nuevo 1" value="X">
+                    <input type="text" id="reemplazo2" placeholder="Nuevo 2" value="Y">
+                    <button onclick="reemplazarElementos()">Reemplazar</button>
+                    <button onclick="resetearElementos()" class="btn-reset">Resetear</button>
+                </div>
+                <div class="result" id="result-3"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Ejercicio 5 - Método splice()</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="global.js"></script>
+</body>
+</html>

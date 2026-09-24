@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto 3 - LocalStorage Personas</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- BOTÓN DE SCROLL -->
+    <button id="scrollTopBtn" class="scroll-top" onclick="scrollToTop()">⬆</button>
+
+    <div class="container">
+        <!-- ===== HEADER ===== -->
+        <header>
+            <div class="header-left">
+                <h1>Almacén de Personas</h1>
+                <p>Guardar y gestionar personas en LocalStorage</p>
+            </div>
+            <button id="themeToggle" class="theme-btn" onclick="toggleTheme()">🌙</button>
+        </header>
+
+        <!-- ===== FORMULARIO Y LISTA ===== -->
+        <div class="main-grid">
+            <!-- ===== FORMULARIO ===== -->
+            <div class="form-section">
+                <h2>Registrar Persona</h2>
+                <form id="personForm" onsubmit="return false;">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Nombre:</label>
+                            <input type="text" id="nombre" placeholder="Ej: Juan" required>
+                            <small class="error" id="nombreError"></small>
+                        </div>
+                        <div class="form-group">
+                            <label>Apellido:</label>
+                            <input type="text" id="apellido" placeholder="Ej: Pérez" required>
+                            <small class="error" id="apellidoError"></small>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Edad:</label>
+                            <input type="number" id="edad" placeholder="Ej: 25" required>
+                            <small class="error" id="edadError"></small>
+                        </div>
+                        <div class="form-group">
+                            <label>Fecha nacimiento:</label>
+                            <input type="date" id="fechaNacimiento" required>
+                            <small class="error" id="fechaError"></small>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Sexo:</label>
+                            <select id="sexo" required>
+                                <option value="">Seleccionar</option>
+                                <option value="Masculino">Masculino</option>
+                                <option value="Femenino">Femenino</option>
+                                <option value="Otro">Otro</option>
+                            </select>
+                            <small class="error" id="sexoError"></small>
+                        </div>
+                        <div class="form-group">
+                            <label>Documento:</label>
+                            <input type="text" id="documento" placeholder="Ej: 12345678A" required>
+                            <small class="error" id="documentoError"></small>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Estado civil:</label>
+                            <select id="estadoCivil" required>
+                                <option value="">Seleccionar</option>
+                                <option value="Soltero/a">Soltero/a</option>
+                                <option value="Casado/a">Casado/a</option>
+                                <option value="Divorciado/a">Divorciado/a</option>
+                                <option value="Viudo/a">Viudo/a</option>
+                                <option value="Unión libre">Unión libre</option>
+                            </select>
+                            <small class="error" id="estadoError"></small>
+                        </div>
+                        <div class="form-group">
+                            <label>Nacionalidad:</label>
+                            <input type="text" id="nacionalidad" placeholder="Ej: Española" required>
+                            <small class="error" id="nacionalidadError"></small>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Teléfono:</label>
+                            <input type="tel" id="telefono" placeholder="Ej: 600000000" required>
+                            <small class="error" id="telefonoError"></small>
+                        </div>
+                        <div class="form-group">
+                            <label>Email:</label>
+                            <input type="email" id="email" placeholder="Ej: correo@email.com" required>
+                            <small class="error" id="emailError"></small>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Hijos:</label>
+                            <select id="hijos" onchange="toggleHijos()">
+                                <option value="no">No</option>
+                                <option value="si">Sí</option>
+                            </select>
+                        </div>
+                        <div class="form-group" id="hijosGroup" style="display:none;">
+                            <label>Cantidad de hijos:</label>
+                            <input type="number" id="cantidadHijos" placeholder="0" min="0" value="0">
+                        </div>
+                    </div>
+                    <button type="button" class="btn-primary" onclick="guardarPersona()">Guardar Persona</button>
+                </form>
+            </div>
+
+            <!-- ===== LISTA DE PERSONAS ===== -->
+            <div class="list-section">
+                <div class="list-header">
+                    <h2>Personas Registradas</h2>
+                    <div class="list-actions">
+                        <span id="contadorPersonas">0 personas</span>
+                        <button onclick="exportarCSV()" class="btn-export">Exportar CSV</button>
+                        <button onclick="eliminarTodos()" class="btn-danger">Eliminar Todos</button>
+                    </div>
+                </div>
+                <div class="search-box">
+                    <input type="text" id="searchPersona" placeholder="Buscar persona" oninput="buscarPersona()">
+                </div>
+                <div class="personas-grid" id="personasGrid">
+                    <p class="empty-message">No hay personas registradas</p>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Proyecto 3 - LocalStorage Personas</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

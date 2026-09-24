@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>includes() - Ejercicio 8</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <button id="scrollTopBtn" class="scroll-top" onclick="scrollToTop()">⬆</button>
+
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <a href="../index.html" class="back">← Volver al menú</a>
+                <button id="themeToggle" class="theme-btn" onclick="toggleTheme()">🌙</button>
+            </div>
+            <h1>8. includes()</h1>
+            <p>Verifica si un elemento existe en el array</p>
+        </header>
+
+        <main>
+            <div class="exercise-item">
+                <h3>Buscar "admin"</h3>
+                <p class="description">Comprueba si el array contiene la palabra "admin"</p>
+                <button onclick="buscarAdmin()">Buscar</button>
+                <div class="result" id="result-1"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3>Buscar "verde"</h3>
+                <p class="description">Indica si el color "verde" existe en el array</p>
+                <button onclick="buscarVerde()">Buscar</button>
+                <div class="result" id="result-2"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3>Verificar número</h3>
+                <p class="description">Verifica si un número está presente antes de agregarlo</p>
+                <div class="input-group">
+                    <input type="number" id="numeroVerificar" placeholder="Número" value="6">
+                    <button onclick="verificarNumero()">Verificar y Agregar</button>
+                </div>
+                <div class="result" id="result-3"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Ejercicio 8 - Método includes()</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="global.js"></script>
+</body>
+</html>

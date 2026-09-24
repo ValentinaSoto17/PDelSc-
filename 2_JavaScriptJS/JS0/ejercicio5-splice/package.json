@@ -1,0 +1,11 @@
+{
+  "name": "ejercicio5-splice",
+  "version": "1.0.0",
+  "description": "Método splice() - Agrega, elimina o reemplaza elementos",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC"
+}

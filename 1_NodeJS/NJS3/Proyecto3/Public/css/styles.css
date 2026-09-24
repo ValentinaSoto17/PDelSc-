@@ -1,0 +1,20 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eef2ff;
+  padding: 30px;
+}
+
+button {
+  background-color: #4c9bf5;
+  color: white;
+  border: none;
+  padding: 10px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+#contenedor {
+  background-color: white;
+  padding: 20px;
+  margin-top: 20px;
+}

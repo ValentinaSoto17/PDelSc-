@@ -1,0 +1,11 @@
+{
+  "name": "ejercicio10-map",
+  "version": "1.0.0",
+  "description": "Método map() - Transforma cada elemento del array",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC"
+}

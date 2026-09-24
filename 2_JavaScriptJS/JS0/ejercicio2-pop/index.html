@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pop() - Ejercicio 2</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <button id="scrollTopBtn" class="scroll-top" onclick="scrollToTop()">⬆</button>
+
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <a href="../index.html" class="back">← Volver al menú</a>
+                <button id="themeToggle" class="theme-btn" onclick="toggleTheme()">🌙</button>
+            </div>
+            <h1>2. pop()</h1>
+            <p>Elimina el último elemento de un array y lo devuelve</p>
+        </header>
+
+        <main>
+            <div class="exercise-item">
+                <h3>Eliminar animal</h3>
+                <p class="description">Elimina el último elemento de un array de animales</p>
+                <div class="input-group">
+                    <div class="array-display">
+                        <span>Animales: </span>
+                        <span id="animalesDisplay">[Perro, Gato, Pájaro, Pez]</span>
+                    </div>
+                    <button onclick="eliminarAnimal()">Eliminar Último</button>
+                    <button onclick="resetearAnimales()" class="btn-reset">Resetear</button>
+                </div>
+                <div class="result" id="result-1"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3>Lista de compras</h3>
+                <p class="description">Quita el último producto y muestra cuál fue eliminado</p>
+                <div class="input-group">
+                    <div class="array-display">
+                        <span>Productos: </span>
+                        <span id="comprasDisplay">[Pan, Leche, Huevos, Queso, Manzanas]</span>
+                    </div>
+                    <button onclick="eliminarProducto()">Quitar Producto</button>
+                    <button onclick="resetearCompras()" class="btn-reset">Resetear</button>
+                </div>
+                <div class="result" id="result-2"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3>Vaciar array con pop()</h3>
+                <p class="description">Usa un bucle while para vaciar un array con pop()</p>
+                <div class="input-group">
+                    <div class="array-display">
+                        <span>Números: </span>
+                        <span id="numerosDisplayPop">[1, 2, 3, 4, 5]</span>
+                    </div>
+                    <button onclick="vaciarArray()">Vaciar Array</button>
+                    <button onclick="resetearNumerosPop()" class="btn-reset">Resetear</button>
+                </div>
+                <div class="result" id="result-3"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Ejercicio 2 - Método pop()</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="global.js"></script>
+</body>
+</html>

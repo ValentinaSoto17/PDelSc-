@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>indexOf() - Ejercicio 7</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <button id="scrollTopBtn" class="scroll-top" onclick="scrollToTop()">⬆</button>
+
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <a href="../index.html" class="back">← Volver al menú</a>
+                <button id="themeToggle" class="theme-btn" onclick="toggleTheme()">🌙</button>
+            </div>
+            <h1>7. indexOf()</h1>
+            <p>Encuentra la posición de un elemento en el array</p>
+        </header>
+
+        <main>
+            <div class="exercise-item">
+                <h3>Buscar "perro"</h3>
+                <p class="description">Encuentra la posición de la palabra "perro" en un array</p>
+                <button onclick="buscarPerro()">Buscar</button>
+                <div class="result" id="result-1"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3>Buscar número 50</h3>
+                <p class="description">Verifica si el número 50 está en el array y en qué posición</p>
+                <button onclick="buscarNumero()">Buscar</button>
+                <div class="result" id="result-2"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3>Buscar ciudad</h3>
+                <p class="description">Muestra el índice de "Madrid" o un mensaje si no está</p>
+                <div class="input-group">
+                    <input type="text" id="ciudadBuscar" placeholder="Ciudad" value="Madrid">
+                    <button onclick="buscarCiudad()">Buscar</button>
+                </div>
+                <div class="result" id="result-3"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Ejercicio 7 - Método indexOf()</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="global.js"></script>
+</body>
+</html>

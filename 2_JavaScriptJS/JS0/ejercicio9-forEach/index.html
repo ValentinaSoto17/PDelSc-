@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forEach() - Ejercicio 9</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <button id="scrollTopBtn" class="scroll-top" onclick="scrollToTop()">⬆</button>
+
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <a href="../index.html" class="back">← Volver al menú</a>
+                <button id="themeToggle" class="theme-btn" onclick="toggleTheme()">🌙</button>
+            </div>
+            <h1>9. forEach()</h1>
+            <p>Itera sobre cada elemento del array</p>
+        </header>
+
+        <main>
+            <div class="exercise-item">
+                <h3>Saludar nombres</h3>
+                <p class="description">Muestra todos los nombres con un saludo personalizado</p>
+                <button onclick="saludarNombres()">Saludar</button>
+                <div class="result" id="result-1"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3>Doble de números</h3>
+                <p class="description">Imprime el doble de cada número usando forEach()</p>
+                <button onclick="mostrarDoble()">Calcular</button>
+                <div class="result" id="result-2"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3>Datos de usuarios</h3>
+                <p class="description">Muestra cada nombre con su edad de un array de objetos</p>
+                <button onclick="mostrarUsuarios()">Mostrar</button>
+                <div class="result" id="result-3"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Ejercicio 9 - Método forEach()</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="global.js"></script>
+</body>
+</html>

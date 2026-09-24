@@ -1,0 +1,11 @@
+{
+  "name": "ejercicio6-slice",
+  "version": "1.0.0",
+  "description": "Método slice() - Crea una copia parcial del array",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC"
+}

@@ -1,0 +1,70 @@
+/* src/styles/theme.css */
+
+:root {
+  /* COLORES BASE */
+  --bg: #fdf8f3;
+  --bg-alt: #faf3ec;
+  --bg-card: #ffffff;
+  --text: #2c2c2c;
+  --text-muted: #6b6b6b;
+  --text-light: #a0a0a0;
+
+  /* ACENTOS PASTEL */
+  --lila: #c7b8e8;
+  --lila-soft: #e6def5;
+  --menta: #b8e8d4;
+  --menta-soft: #ddf5ec;
+  --durazno: #f5c9a8;
+  --durazno-soft: #fbe4d1;
+  --rosa: #f5b8c8;
+  --rosa-soft: #fbdde5;
+  --amarillo: #f5e0a8;
+  --amarillo-soft: #faf0d1;
+
+  /* COLORES FUERTES */
+  --coral: #e74c3c;
+  --coral-hover: #c0392b;
+  --violeta: #9b59b6;
+  --azul: #5b8def;
+
+  /* BORDES Y SOMBRAS */
+  --border: #e8e0d5;
+  --border-soft: #f0e8dd;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+  --shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.1);
+  --shadow-color: 0 8px 24px rgba(199, 184, 232, 0.3);
+
+  /* ESPACIADO */
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 20px;
+  --radius-full: 999px;
+
+  /* TRANSICIONES */
+  --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-theme="dark"] {
+  --bg: #1a1816;
+  --bg-alt: #242220;
+  --bg-card: #2a2826;
+  --text: #f0ece5;
+  --text-muted: #a8a29c;
+  --text-light: #6b6660;
+
+  --border: #3a3733;
+  --border-soft: #322f2c;
+
+  --lila-soft: #3a3150;
+  --menta-soft: #1f3a31;
+  --durazno-soft: #3a2e22;
+  --rosa-soft: #3a2530;
+  --amarillo-soft: #3a3420;
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.2);
+  --shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.4);
+  --shadow-color: 0 8px 24px rgba(199, 184, 232, 0.15);
+}

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>InfoActualiza - Diario Online</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+    <div class="container d-flex justify-content-between align-items-center"></div>
+    <span>Marzo 2026</span>
+        <div class="d-flex gap-3">
+    </div>
+</div>
+
+<!-- MASTHEAD -->
+<div class="masthead">
+    <div class="container">
+        <div class="masthead-title">📰 InfoActualiza</div>
+        <div class="masthead-tagline">Noticias actuales en un solo lugar</div>
+        <div class="masthead-meta">Mar del Plata · Edición Digital · Año 2026</div>
+    </div>
+</div>
+
+
+<!-- MAIN -->
+<main class="container py-2">
+
+    <div class="section-label">Últimas Noticias</div>
+
+    <div class="row g-0">
+
+        <!-- LEFT: Feature Cards -->
+        <div class="col-lg-8 col-divider pe-lg-4">
+
+            <!-- Top 2 feature cards -->
+            <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                    <div class="card-feature h-100">
+                        <img src="imagenes/tormenta-alerta-clima.jpeg" class="img-fluid" alt="Clima">
+                        <div class="card-body">
+                            <span class="cat-badge">Clima</span>
+                            <h3>🌍 Cambio climático en Mar del Plata</h3>
+                            <p>El SMN informa tormentas de variada intensidad, algunas localmente fuertes, con alertas activas para la zona.</p>
+                            <a href="noticia-clima.html" class="read-link">Leer más</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card-feature h-100">
+                        <img src="imagenes/viktor-orban-hungria.jpg" class="img-fluid" alt="Política">
+                        <div class="card-body">
+                            <span class="cat-badge">Política</span>
+                            <h3>🌐 Viktor Orbán recibe a Milei</h3>
+                            <p>El primer ministro húngaro, aliado de Putin y Trump, genera polémica con la visita del presidente argentino.</p>
+                            <a href="noticia-politica.html" class="read-link">Leer más</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Large feature -->
+            <div class="row g-3 mb-3">
+                <div class="col-12">
+                    <div class="card-feature img-large title-large">
+                        <img src="imagenes/Bombonera-2.png" class="img-fluid" alt="Deportes">
+                        <div class="card-body">
+                            <span class="cat-badge">Deportes</span>
+                            <h3>⚽ Avanza la ampliación de La Bombonera</h3>
+                            <p>La CNRT aprobó el anteproyecto presentado por Boca Juniors. Las obras podrían comenzar en los próximos meses y convertirla en el estadio más moderno del país.</p>
+                            <a href="noticia-deportes.html" class="read-link">Leer más</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 small cards -->
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <div class="card-feature img-small title-small h-100">
+                        <img src="imagenes/banco-central-argentina.webp" class="img-fluid" alt="Economía">
+                        <div class="card-body">
+                            <span class="cat-badge">Economía</span>
+                            <h3>💰 Reservas en caída</h3>
+                            <p>El Banco Central compró dólares, pero las reservas siguen bajando.</p>
+                           <a href="noticia-economia.html" class="read-link">Leer más</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card-feature img-small title-small h-100">
+                        <img src="imagenes/rooster-serie-steve-carell.webp" class="img-fluid" alt="Cine">
+                        <div class="card-body">
+                            <span class="cat-badge">Cine & TV</span>
+                            <h3>🎬 Nueva serie con Steve Carell</h3>
+                            <p>Una comedia con altibajos pero grandes actuaciones.</p>
+                            <a href="noticia-cine.html" class="read-link">Leer más</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card-feature img-small title-small h-100">
+                        <img src="imagenes/image.webp" class="img-fluid" alt="Música">
+                        <div class="card-body">
+                            <span class="cat-badge">Música</span>
+                            <h3>🎸 AC/DC en Argentina</h3>
+                            <p>Stevie Young fue hospitalizado tras llegar a Buenos Aires.</p>
+                            <a href="noticia-musica.html" class="read-link">Leer más</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div><!-- /col-lg-8 -->
+
+        <!-- RIGHT: Sidebar -->
+        <div class="col-lg-4 ps-lg-4 mt-4 mt-lg-0">
+
+            <!-- Trending -->
+            <div class="sidebar-widget">
+                <h5>Lo más leído</h5>
+                <div class="trending-item">
+                    <span class="trending-num">1</span>
+                    <div>
+                        <span class="trending-cat">Seguridad</span>
+                        <div class="trending-title">🚨 Caso Alerta Sofía: rápida acción de fuerzas de seguridad</div>
+                    </div>
+                </div>
+                <div class="trending-item">
+                    <span class="trending-num">2</span>
+                    <div>
+                        <span class="trending-cat">Sociedad</span>
+                        <div class="trending-title">🧠 Un análisis de sangre podría anticipar el Alzheimer</div>
+                    </div>
+                </div>
+                <div class="trending-item">
+                    <span class="trending-num">3</span>
+                    <div>
+                        <span class="trending-cat">Espectáculos</span>
+                        <div class="trending-title">🎭 Andrea del Boca en GH: problemas de salud</div>
+                    </div>
+                </div>
+                <div class="trending-item">
+                    <span class="trending-num">4</span>
+                    <div>
+                        <span class="trending-cat">TV</span>
+                        <div class="trending-title">📺 Gran expectativa por la final de MasterChef 2026</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- List news -->
+            <div class="sidebar-widget">
+                <h5>Otras noticias</h5>
+                <div class="card-list">
+                    <img src="imagenes/andrea-del-boca-estudio.webp" class="img-fluid" alt="Espectáculo">
+                    <div>
+                        <span class="cat-badge">Espectáculos</span>
+                        <h4>🎭 Andrea del Boca en GH</h4>
+                        <p>Problemas de salud ponen en duda su continuidad en el reality.</p>
+                        <a href="noticia-espectaculo.html" class="read-link mt-1 d-inline-block">Leer más</a>
+                    </div>
+                </div>
+                <div class="card-list">
+                    <img src="imagenes/alert-asofia.jpg" class="img-fluid" alt="Seguridad">
+                    <div>
+                        <span class="cat-badge">Seguridad</span>
+                        <h4>🚨 Caso Alerta Sofía</h4>
+                        <p>Rápida acción de fuerzas de seguridad en una desaparición.</p>
+                        <a href="noticia-seguridad.html" class="read-link mt-1 d-inline-block">Leer más</a>
+                    </div>
+                </div>
+                <div class="card-list">
+                    <img src="imagenes/png_20220228_164038_0000.jpg" class="img-fluid" alt="Sociedad">
+                    <div>
+                        <span class="cat-badge">Sociedad</span>
+                        <h4>🧠 Avances contra el Alzheimer</h4>
+                        <p>Un análisis de sangre podría anticipar la enfermedad.</p>
+                        <a href="noticia-sociedad.html" class="read-link mt-1 d-inline-block">Leer más</a>
+                    </div>
+                </div>
+                <div class="card-list">
+                    <img src="imagenes/MasterChef-Celebrity.png" class="img-fluid" alt="TV">
+                    <div>
+                        <span class="cat-badge">TV</span>
+                        <h4>📺 Final de MasterChef 2026</h4>
+                        <p>Gran expectativa por conocer al ganador del reality.</p>
+                        <a href="noticia-Masterchef.html" class="read-link mt-1 d-inline-block">Leer más</a>
+                    </div>
+                </div>
+            </div>
+
+        </div><!-- /sidebar -->
+    </div><!-- /row -->
+</main>
+
+<!-- FORMULARIO-->
+<div class="Formulario">
+  <button
+    type="button"
+    class="btn btn-primary dropdown-toggle"
+    data-bs-toggle="dropdown"
+    aria-expanded="false"
+    data-bs-auto-close="outside"
+  >
+    Formulario Desplegable
+  </button>
+
+  <form class="dropdown-menu p-4" id="loginForm" novalidate style="min-width: 300px;">
+
+    <div class="mb-3">
+      <label for="loginEmail" class="form-label">Correo Electrónico</label>
+      <input
+        type="email"
+        class="form-control"
+        id="loginEmail"
+        placeholder="email@gmail.com"
+        required
+      >
+      <div class="valid-feedback">¡Correo válido!</div>
+      <div class="invalid-feedback">Por favor ingresá un correo electrónico válido.</div>
+    </div>
+
+    <div class="mb-3">
+      <label for="loginPassword" class="form-label">Contraseña</label>
+      <input
+        type="password"
+        class="form-control"
+        id="loginPassword"
+        placeholder="Contraseña"
+        required
+        minlength="6"
+      >
+      <div class="valid-feedback">Contraseña válida.</div>
+      <div class="invalid-feedback">La contraseña debe tener al menos 6 caracteres.</div>
+    </div>
+
+    <div class="mb-3">
+      <div class="form-check">
+        <input type="checkbox" class="form-check-input" id="dropdownCheck2">
+        <label class="form-check-label" for="dropdownCheck2">Recordarme</label>
+      </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary w-100">Acceder</button>
+
+  </form>
+</div>
+
+<script>
+  (() => {
+    const form = document.getElementById('loginForm');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      form.classList.add('was-validated');
+
+      if (form.checkValidity()) {
+        // Acción al enviar: podés reemplazar esto con tu lógica real
+        alert('¡Inicio de sesión exitoso!');
+        form.reset();
+        form.classList.remove('was-validated');
+      }
+    });
+  })();
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

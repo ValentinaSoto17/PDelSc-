@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shift() - Ejercicio 4</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <button id="scrollTopBtn" class="scroll-top" onclick="scrollToTop()">⬆</button>
+
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <a href="../index.html" class="back">← Volver al menú</a>
+                <button id="themeToggle" class="theme-btn" onclick="toggleTheme()">🌙</button>
+            </div>
+            <h1>4. shift()</h1>
+            <p>Elimina el primer elemento de un array y lo devuelve</p>
+        </header>
+
+        <main>
+            <div class="exercise-item">
+                <h3>Quitar primer número</h3>
+                <p class="description">Quita el primer número de un array de enteros</p>
+                <div class="input-group">
+                    <div class="array-display">
+                        <span>Números: </span>
+                        <span id="numerosDisplayShift">[10, 20, 30, 40, 50]</span>
+                    </div>
+                    <button onclick="quitarPrimerNumero()">Quitar Número</button>
+                    <button onclick="resetearNumerosShift()" class="btn-reset">Resetear</button>
+                </div>
+                <div class="result" id="result-1"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3>Mensajes del chat</h3>
+                <p class="description">Elimina el primer mensaje de un array de mensajes</p>
+                <div class="input-group">
+                    <div class="array-display">
+                        <span>Mensajes: </span>
+                        <span id="mensajesDisplay">[Hola, ¿Cómo estás?, Nos vemos mañana, ¡Feliz cumpleaños!]</span>
+                    </div>
+                    <button onclick="eliminarMensaje()">Eliminar Mensaje</button>
+                    <button onclick="resetearMensajes()" class="btn-reset">Resetear</button>
+                </div>
+                <div class="result" id="result-2"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3>Cola de atención al cliente</h3>
+                <p class="description">Usa shift() para simular una cola de atención</p>
+                <div class="input-group">
+                    <div class="array-display">
+                        <span>Cola: </span>
+                        <span id="colaDisplay">[Cliente 1, Cliente 2, Cliente 3, Cliente 4]</span>
+                    </div>
+                    <button onclick="atenderCliente()">Atender Cliente</button>
+                    <button onclick="resetearCola()" class="btn-reset">Resetear</button>
+                </div>
+                <div class="result" id="result-3"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Ejercicio 4 - Método shift()</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="global.js"></script>
+</body>
+</html>

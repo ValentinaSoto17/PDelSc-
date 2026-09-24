@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>map() - Ejercicio 10</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <button id="scrollTopBtn" class="scroll-top" onclick="scrollToTop()">⬆</button>
+
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <a href="../index.html" class="back">← Volver al menú</a>
+                <button id="themeToggle" class="theme-btn" onclick="toggleTheme()">🌙</button>
+            </div>
+            <h1>10. map()</h1>
+            <p>Transforma cada elemento del array creando uno nuevo</p>
+        </header>
+
+        <main>
+            <div class="exercise-item">
+                <h3>Multiplicar por 3</h3>
+                <p class="description">Crea un nuevo array con cada número multiplicado por 3</p>
+                <button onclick="multiplicarPorTres()">Calcular</button>
+                <div class="result" id="result-1"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3>Nombres en mayúsculas</h3>
+                <p class="description">Convierte un array de nombres a mayúsculas</p>
+                <button onclick="nombresMayusculas()">Convertir</button>
+                <div class="result" id="result-2"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3>Calcular IVA</h3>
+                <p class="description">Agrega el 21% de IVA a un array de precios</p>
+                <button onclick="calcularIVA()">Calcular</button>
+                <div class="result" id="result-3"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Ejercicio 10 - Método map()</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="global.js"></script>
+</body>
+</html>

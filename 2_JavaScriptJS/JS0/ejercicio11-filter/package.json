@@ -1,0 +1,11 @@
+{
+  "name": "ejercicio11-filter",
+  "version": "1.0.0",
+  "description": "Método filter() - Filtra elementos según una condición",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC"
+}

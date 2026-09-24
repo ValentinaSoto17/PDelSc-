@@ -1,0 +1,11 @@
+{
+  "name": "ejercicio12-reduce",
+  "version": "1.0.0",
+  "description": "Método reduce() - Reduce el array a un solo valor",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC"
+}

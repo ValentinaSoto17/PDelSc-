@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>push() - Ejercicio 1</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <button id="scrollTopBtn" class="scroll-top" onclick="scrollToTop()">⬆</button>
+
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <a href="../index.html" class="back">← Volver al menú</a>
+                <button id="themeToggle" class="theme-btn" onclick="toggleTheme()">🌙</button>
+            </div>
+            <h1> 1. push()</h1>
+            <p>Agrega uno o más elementos al final de un array</p>
+        </header>
+
+        <main>
+            <div class="exercise-item">
+                <h3> Agregar frutas</h3>
+                <p class="description">Crea un array vacío y agrega tres frutas usando push()</p>
+                <div class="input-group">
+                    <input type="text" id="fruta1" placeholder="Fruta 1" value="Naranja">
+                    <input type="text" id="fruta2" placeholder="Fruta 2" value="Banana">
+                    <input type="text" id="fruta3" placeholder="Fruta 3" value="Uva">
+                    <button onclick="agregarFrutas()">Agregar Frutas</button>
+                    <button onclick="resetearFrutas()" class="btn-reset">Resetear</button>
+                </div>
+                <div class="result" id="result-1"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3> Agregar amigos</h3>
+                <p class="description">Agrega los nombres de 3 amigos a un array existente</p>
+                <div class="input-group">
+                    <input type="text" id="amigo1" placeholder="Amigo 1" value="Camila">
+                    <input type="text" id="amigo2" placeholder="Amigo 2" value="Ana">
+                    <input type="text" id="amigo3" placeholder="Amigo 3" value="Mateo">
+                    <button onclick="agregarAmigos()">Agregar Amigos</button>
+                    <button onclick="resetearAmigos()" class="btn-reset">Resetear</button>
+                </div>
+                <div class="result" id="result-2"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3> Agregar número condicional</h3>
+                <p class="description">Agrega un número solo si es mayor que el último elemento</p>
+                <div class="input-group">
+                    <div class="array-display">
+                        <span>Array actual: </span>
+                        <span id="numerosDisplay">[10, 20, 30]</span>
+                    </div>
+                    <input type="number" id="nuevoNumero" placeholder="Nuevo número" value="25">
+                    <button onclick="agregarNumeroCondicional()">Agregar Número</button>
+                    <button onclick="resetearNumeros()" class="btn-reset">Resetear</button>
+                </div>
+                <div class="result" id="result-3"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Ejercicio 1 - Método push()</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="global.js"></script>
+</body>
+</html>

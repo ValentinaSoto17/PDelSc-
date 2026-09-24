@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto 1 - Formularios Dinámicos</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- BOTÓN DE SCROLL -->
+    <button id="scrollTopBtn" class="scroll-top" onclick="scrollToTop()">⬆</button>
+
+    <div class="container">
+        <!-- ===== HEADER ===== -->
+        <header>
+            <div class="header-top">
+                <h1>Formularios Dinámicos</h1>
+                <button id="themeToggle" class="theme-btn" onclick="toggleTheme()">🌙</button>
+            </div>
+            <p>Demostración de las 3 formas de lectura de formularios en JavaScript</p>
+        </header>
+
+        <!-- ===== TARJETAS DE FORMULARIOS ===== -->
+        <div class="forms-grid">
+            <!-- ===== FORMA 1: document.forms ===== -->
+            <div class="form-card">
+                <div class="card-header">
+                    <span class="badge badge-1">Forma 1</span>
+                    <h2>document.forms</h2>
+                </div>
+                <p class="card-desc">Usando <code>document.forms['nombre']</code></p>
+                
+                <form id="form1" name="form1" onsubmit="return false;">
+                    <div class="form-group">
+                        <label>Nombre:</label>
+                        <input type="text" name="nombre1" placeholder="Ej: Camilo" value="Camilo Gonzalez">
+                    </div>
+                    <div class="form-group">
+                        <label>Email:</label>
+                        <input type="email" name="email1" placeholder="ejemplo@mail.com" value="camilo@mail.com">
+                    </div>
+                    <button type="button" onclick="leerForm1()" class="btn-primary">
+                        Enviar (Forma 1)
+                    </button>
+                </form>
+                <div class="result" id="result1">
+                    <span class="placeholder">Esperando datos</span>
+                </div>
+            </div>
+
+            <!-- ===== FORMA 2: getElementById ===== -->
+            <div class="form-card">
+                <div class="card-header">
+                    <span class="badge badge-2">Forma 2</span>
+                    <h2>getElementById</h2>
+                </div>
+                <p class="card-desc">Usando <code>document.getElementById('id')</code></p>
+                
+                <form id="form2" onsubmit="return false;">
+                    <div class="form-group">
+                        <label>Nombre:</label>
+                        <input type="text" id="nombre2" placeholder="Ej: María" value="María Gómez">
+                    </div>
+                    <div class="form-group">
+                        <label>Email:</label>
+                        <input type="email" id="email2" placeholder="maria@mail.com" value="maria@mail.com">
+                    </div>
+                    <button type="button" onclick="leerForm2()" class="btn-primary">
+                        Enviar (Forma 2)
+                    </button>
+                </form>
+                <div class="result" id="result2">
+                    <span class="placeholder">Esperando datos</span>
+                </div>
+            </div>
+
+            <!-- ===== FORMA 3: querySelector ===== -->
+            <div class="form-card">
+                <div class="card-header">
+                    <span class="badge badge-3">Forma 3</span>
+                    <h2>querySelector</h2>
+                </div>
+                <p class="card-desc">Usando <code>document.querySelector('.clase')</code></p>
+                
+                <form id="form3" onsubmit="return false;">
+                    <div class="form-group">
+                        <label>Nombre:</label>
+                        <input type="text" class="input-nombre3" placeholder="Ej: Carlos" value="Carlos López">
+                    </div>
+                    <div class="form-group">
+                        <label>Email:</label>
+                        <input type="email" class="input-email3" placeholder="carlos@mail.com" value="carlos@mail.com">
+                    </div>
+                    <button type="button" onclick="leerForm3()" class="btn-primary">
+                        Enviar (Forma 3)
+                    </button>
+                </form>
+                <div class="result" id="result3">
+                    <span class="placeholder">Esperando datos</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== USUARIOS REGISTRADOS ===== -->
+        <section class="users-section">
+            <h2>Usuarios Registrados</h2>
+            <div class="users-grid" id="usersGrid">
+                <p class="empty-message">No hay usuarios registrados aún</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>Proyecto 1 - Formularios Dinámicos | 3 formas de lectura</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

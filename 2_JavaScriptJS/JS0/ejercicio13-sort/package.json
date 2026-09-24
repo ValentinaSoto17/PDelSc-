@@ -1,0 +1,11 @@
+{
+  "name": "ejercicio13-sort",
+  "version": "1.0.0",
+  "description": "Método sort() - Ordena los elementos del array",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC"
+}

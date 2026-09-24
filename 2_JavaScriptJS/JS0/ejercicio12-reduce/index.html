@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>reduce() - Ejercicio 12</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <button id="scrollTopBtn" class="scroll-top" onclick="scrollToTop()">⬆</button>
+
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <a href="../index.html" class="back">← Volver al menú</a>
+                <button id="themeToggle" class="theme-btn" onclick="toggleTheme()">🌙</button>
+            </div>
+            <h1>12. reduce()</h1>
+            <p>Reduce el array a un solo valor</p>
+        </header>
+
+        <main>
+            <div class="exercise-item">
+                <h3>Sumar elementos</h3>
+                <p class="description">Suma todos los elementos de un array</p>
+                <button onclick="sumarElementos()">Sumar</button>
+                <div class="result" id="result-1"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3>Multiplicar elementos</h3>
+                <p class="description">Multiplica todos los elementos de un array</p>
+                <button onclick="multiplicarElementos()">Multiplicar</button>
+                <div class="result" id="result-2"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3>Total de precios</h3>
+                <p class="description">Calcula el total de precios de un array de objetos</p>
+                <button onclick="totalPrecios()">Calcular</button>
+                <div class="result" id="result-3"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Ejercicio 12 - Método reduce()</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="global.js"></script>
+</body>
+</html>

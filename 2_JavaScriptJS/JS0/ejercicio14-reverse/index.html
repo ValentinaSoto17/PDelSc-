@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>reverse() - Ejercicio 14</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <button id="scrollTopBtn" class="scroll-top" onclick="scrollToTop()">⬆</button>
+
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <a href="../index.html" class="back">← Volver al menú</a>
+                <button id="themeToggle" class="theme-btn" onclick="toggleTheme()">🌙</button>
+            </div>
+            <h1>14. reverse()</h1>
+            <p>Invierte el orden de los elementos de un array</p>
+        </header>
+
+        <main>
+            <div class="exercise-item">
+                <h3>Invertir letras</h3>
+                <p class="description">Invierte un array de letras</p>
+                <button onclick="invertirLetras()">Invertir</button>
+                <div class="result" id="result-1"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3>Invertir números</h3>
+                <p class="description">Invierte el orden de un array de números</p>
+                <button onclick="invertirNumeros()">Invertir</button>
+                <div class="result" id="result-2"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3>Invertir texto</h3>
+                <p class="description">Convierte un string en array y revierte el texto</p>
+                <div class="input-group">
+                    <input type="text" id="textoInvertir" placeholder="Texto" value="JavaScript es increíble">
+                    <button onclick="invertirTexto()">Invertir</button>
+                </div>
+                <div class="result" id="result-3"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Ejercicio 14 - Método reverse()</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="global.js"></script>
+</body>
+</html>

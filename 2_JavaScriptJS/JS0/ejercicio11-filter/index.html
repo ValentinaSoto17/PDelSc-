@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>filter() - Ejercicio 11</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <button id="scrollTopBtn" class="scroll-top" onclick="scrollToTop()">⬆</button>
+
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <a href="../index.html" class="back">← Volver al menú</a>
+                <button id="themeToggle" class="theme-btn" onclick="toggleTheme()">🌙</button>
+            </div>
+            <h1>11. filter()</h1>
+            <p>Filtra elementos según una condición</p>
+        </header>
+
+        <main>
+            <div class="exercise-item">
+                <h3>Filtrar mayores a 10</h3>
+                <p class="description">Filtra los números mayores a 10 de un array</p>
+                <button onclick="filtrarMayores()">Filtrar</button>
+                <div class="result" id="result-1"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3>Filtrar palabras largas</h3>
+                <p class="description">Filtra las palabras que tengan más de 5 letras</p>
+                <button onclick="filtrarPalabras()">Filtrar</button>
+                <div class="result" id="result-2"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3>Usuarios activos</h3>
+                <p class="description">Filtra los usuarios activos de un array de objetos</p>
+                <button onclick="filtrarActivos()">Filtrar</button>
+                <div class="result" id="result-3"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Ejercicio 11 - Método filter()</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="global.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Proyecto 6</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+ <main class = "contenedor">
+  <h1>Proyecto 6 - Formulario de Registro</h1>
+
+  <form id="formulario">
+    <label>Nombre:
+      <input type="text" id="nombre" required>
+    </label>
+
+    <label>Correo:
+      <input type="email" id="correo" required>
+    </label>
+
+    <label>Edad:
+      <input type="number" id="edad" required>
+    </label>
+
+    <div class="grupo">
+  <p>Género:</p>
+  <label class="opcion">
+    <input type="radio" name="genero" value="Femenino"> Femenino
+  </label>
+
+  <label class="opcion">
+    <input type="radio" name="genero" value="Masculino"> Masculino
+  </label>
+</div>
+
+    <p>Ciudad:</p>
+    <select id="ciudad">
+      <option value="Jujuy">Jujuy</option>
+      <option value="Buenos Aires">Buenos Aires</option>
+      <option value="Mar del Plata">Mar del Plata</option>
+    </select>
+
+    <div class="grupo">
+  <p>Intereses:</p>
+  <label class="opcion">
+    <input type="checkbox" name="intereses" value="Programación"> Programación
+  </label>
+
+  <label class="opcion">
+    <input type="checkbox" name="intereses" value="Diseño"> Diseño
+  </label>
+
+  <label class="opcion">
+    <input type="checkbox" name="intereses" value="Base de datos"> Base de datos
+  </label>
+</div>
+
+    <br><br>
+    <button type="submit">Registrar</button>
+  </form>
+
+  <div id="resultado"></div>
+ </main>
+
+  <script src="js/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "ejercicio4-shift",
+  "version": "1.0.0",
+  "description": "Método shift() - Elimina el primer elemento del array",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC"
+}

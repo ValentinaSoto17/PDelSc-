@@ -1,0 +1,15 @@
+{
+  "name": "NJS3",
+  "version": "1.0.0",
+  "scripts": {
+    "Proyecto1": "node Proyecto1/server.js",
+    "Proyecto2": "node Proyecto2/server.js",
+    "Proyecto3": "node Proyecto3/server.js",
+    "Proyecto4": "node Proyecto4/server.js",
+    "Proyecto5": "node Proyecto5/server.js",
+    "Proyecto6": "node Proyecto6/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.3"
+  }
+}

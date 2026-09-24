@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto 2 - Almacén de Datos</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- BOTÓN DE SCROLL -->
+    <button id="scrollTopBtn" class="scroll-top" onclick="scrollToTop()">⬆</button>
+
+    <div class="container">
+        <!-- ===== HEADER ===== -->
+        <header>
+            <div class="header-left">
+                <h1>Almacén de Datos</h1>
+                <p>Gestión de deportes, herramientas y precios</p>
+            </div>
+            <button id="themeToggle" class="theme-btn" onclick="toggleTheme()">🌙</button>
+        </header>
+
+        <!-- ===== FORMULARIO ===== -->
+        <div class="form-section">
+            <h2>Agregar Producto</h2>
+            <form id="productForm" onsubmit="return false;">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Producto:</label>
+                        <input type="text" id="producto" placeholder="Ej: Balón de fútbol" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Categoría:</label>
+                        <select id="categoria" required>
+                            <option value="">Seleccionar</option>
+                            <option value="Deporte">Deporte</option>
+                            <option value="Herramienta">Herramienta</option>
+                            <option value="Electrónica">Electrónica</option>
+                            <option value="Hogar">Hogar</option>
+                            <option value="Otro">Otro</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Precio ($):</label>
+                        <input type="number" id="precio" placeholder="0.00" step="0.01" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Stock:</label>
+                        <input type="number" id="stock" placeholder="Cantidad" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Descripción:</label>
+                    <textarea id="descripcion" rows="3" placeholder="Descripción del producto"></textarea>
+                </div>
+                <button type="button" class="btn-primary" onclick="agregarProducto()">Agregar Producto</button>
+            </form>
+        </div>
+
+        <!-- ===== ESTADÍSTICAS ===== -->
+        <div class="stats-section">
+            <div class="stat-card">
+                <h3>Total Productos</h3>
+                <span id="totalProductos">0</span>
+            </div>
+            <div class="stat-card">
+                <h3>Valor Total</h3>
+                <span id="valorTotal">$0</span>
+            </div>
+            <div class="stat-card">
+                <h3>Promedio Precio</h3>
+                <span id="precioPromedio">$0</span>
+            </div>
+        </div>
+
+        <!-- ===== LISTA DE PRODUCTOS ===== -->
+        <div class="products-section">
+            <h2>Lista de Productos</h2>
+            <div class="filters">
+                <input type="text" id="searchInput" placeholder="Buscar producto" oninput="filtrarProductos()">
+                <select id="filterCategory" onchange="filtrarProductos()">
+                    <option value="">Todas las categorías</option>
+                    <option value="Deporte">Deporte</option>
+                    <option value="Herramienta">Herramienta</option>
+                    <option value="Electrónica">Electrónica</option>
+                    <option value="Hogar">Hogar</option>
+                    <option value="Otro">Otro</option>
+                </select>
+            </div>
+            <div class="products-grid" id="productsGrid">
+                <p class="empty-message">No hay productos agregados</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>Proyecto 2 - Almacén de Datos</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+:root {
+    --accent: #e91e63;
+    --accent-hover: #f06292;
+}
+
+.exercise-item {
+    border-left-color: var(--accent) !important;
+}
+
+.exercise-item:hover {
+    border-color: var(--accent) !important;
+    box-shadow: 0 8px 30px rgba(233, 30, 99, 0.15) !important;
+}
+
+button {
+    background: linear-gradient(135deg, var(--accent), #c2185b) !important;
+}
+
+button:hover {
+    background: linear-gradient(135deg, var(--accent-hover), var(--accent)) !important;
+    box-shadow: 0 4px 20px rgba(233, 30, 99, 0.4) !important;
+}
+
+.result {
+    border-left-color: var(--accent) !important;
+}
+
+.result .highlight {
+    color: var(--accent) !important;
+}
+
+.array-display span:last-child {
+    color: var(--accent) !important;
+}
+
+header {
+    border-color: rgba(233, 30, 99, 0.2) !important;
+}
+
+header h1 {
+    background: linear-gradient(135deg, var(--accent), var(--accent-hover)) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--accent) !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent-hover) !important;
+}

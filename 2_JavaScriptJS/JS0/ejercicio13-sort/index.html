@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sort() - Ejercicio 13</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <button id="scrollTopBtn" class="scroll-top" onclick="scrollToTop()">⬆</button>
+
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <a href="../index.html" class="back">← Volver al menú</a>
+                <button id="themeToggle" class="theme-btn" onclick="toggleTheme()">🌙</button>
+            </div>
+            <h1>13. sort()</h1>
+            <p>Ordena los elementos de un array</p>
+        </header>
+
+        <main>
+            <div class="exercise-item">
+                <h3>Ordenar números</h3>
+                <p class="description">Ordena un array de números de menor a mayor</p>
+                <button onclick="ordenarNumeros()">Ordenar</button>
+                <div class="result" id="result-1"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3>Ordenar palabras</h3>
+                <p class="description">Ordena un array de palabras alfabéticamente</p>
+                <button onclick="ordenarPalabras()">Ordenar</button>
+                <div class="result" id="result-2"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3>Ordenar por edad</h3>
+                <p class="description">Ordena un array de objetos por edad</p>
+                <button onclick="ordenarPorEdad()">Ordenar</button>
+                <div class="result" id="result-3"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Ejercicio 13 - Método sort()</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="global.js"></script>
+</body>
+</html>

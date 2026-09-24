@@ -1,0 +1,598 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* ===== VARIABLES ===== */
+:root {
+    --bg-primary: #0a0a0a;
+    --bg-secondary: #1a1a1a;
+    --bg-card: #2d2d2d;
+    --bg-input: #3d3d3d;
+    --bg-header: #1a1a1a;
+    --text-primary: #e0e0e0;
+    --text-secondary: #b0b0b0;
+    --text-title: #ffffff;
+    --border-color: rgba(255, 255, 255, 0.1);
+    --shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    --accent: #6c63ff;
+    --accent-hover: #8a82ff;
+    --success: #4caf50;
+    --danger: #ff6b6b;
+    --color-1: #6c63ff;
+    --color-2: #ff6b6b;
+    --color-3: #4caf50;
+    --border-radius: 12px;
+}
+/* ===== MODO CLARO ===== */
+body.light-mode {
+    --bg-primary: #f0f0f0;
+    --bg-secondary: #ffffff;
+    --bg-card: #ffffff;
+    --bg-input: #e8e8e8;
+    --bg-header: #ffffff;
+    --text-primary: #1a1a1a;
+    --text-secondary: #555555;
+    --text-title: #1a1a1a;
+    --border-color: rgba(0, 0, 0, 0.1);
+    --shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+/* ===== RESET ===== */
+html, body {
+    width: 100%;
+    min-height: 100vh;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    padding: 15px;
+    transition: background 0.3s ease, color 0.3s ease;
+    width: 100%;
+}
+
+.container {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 10px;
+    width: 100%;
+}
+/* ============================================
+   HEADER - MÁS COMPACTO
+   ============================================ */
+header {
+    background: var(--bg-header);
+    padding: 18px 25px;
+    border-radius: var(--border-radius);
+    margin-bottom: 20px;
+    border: 1px solid var(--border-color);
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.header-top h1 {
+    font-size: 1.6rem;
+    background: linear-gradient(135deg, var(--accent), #8a82ff, #b388ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin: 0;
+}
+
+header p {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    margin: 0;
+}
+/* ============================================
+   BOTÓN DE TEMA - MÁS PEQUEÑO
+   ============================================ */
+.theme-btn {
+    background: var(--bg-secondary);
+    border: 2px solid var(--border-color);
+    color: var(--text-primary);
+    font-size: 1.1rem;
+    padding: 6px 12px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-width: 38px;
+    min-height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow);
+}
+
+.theme-btn:hover {
+    transform: scale(1.08);
+    border-color: var(--accent);
+    box-shadow: 0 0 25px rgba(108, 99, 255, 0.3);
+}
+/* ============================================
+   BOTÓN DE SCROLL - MÁS PEQUEÑO
+   ============================================ */
+.scroll-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: var(--accent);
+    color: white;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(108, 99, 255, 0.5);
+    transition: all 0.3s ease;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+}
+
+.scroll-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.scroll-top:hover {
+    transform: translateY(-3px) scale(1.1);
+    box-shadow: 0 6px 30px rgba(108, 99, 255, 0.7);
+}
+
+/* ============================================
+   GRID DE FORMULARIOS - 3 COLUMNAS FIJAS
+   ============================================ */
+.forms-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+    width: 100%;
+}
+
+/* ============================================
+   TARJETAS DE FORMULARIOS - MÁS COMPACTAS
+   ============================================ */
+.form-card {
+    background: var(--bg-card);
+    border-radius: var(--border-radius);
+    padding: 18px 20px;
+    border: 1px solid var(--border-color);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    box-shadow: var(--shadow);
+}
+
+.form-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--accent);
+    box-shadow: 0 8px 30px rgba(108, 99, 255, 0.15);
+}
+
+/* ===== BADGES - MÁS PEQUEÑOS ===== */
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+    flex-wrap: wrap;
+}
+
+.card-header h2 {
+    font-size: 1.05rem;
+    color: var(--text-title);
+    margin: 0;
+}
+
+.badge {
+    padding: 2px 10px;
+    border-radius: 16px;
+    font-size: 0.6rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    color: white;
+}
+
+.badge-1 {
+    background: var(--color-1);
+}
+
+.badge-2 {
+    background: var(--color-2);
+}
+
+.badge-3 {
+    background: var(--color-3);
+}
+
+.card-desc {
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    margin-bottom: 12px;
+}
+
+.card-desc code {
+    background: rgba(108, 99, 255, 0.12);
+    padding: 1px 8px;
+    border-radius: 4px;
+    color: var(--accent);
+    font-size: 0.75rem;
+}
+
+/* ============================================
+   FORMULARIOS - MÁS COMPACTOS
+   ============================================ */
+.form-group {
+    margin-bottom: 10px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 3px;
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 8px 12px;
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    background: var(--bg-input);
+    color: var(--text-primary);
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.15);
+}
+
+.form-group input::placeholder {
+    color: var(--text-secondary);
+    opacity: 0.6;
+}
+
+/* ============================================
+   BOTONES - MÁS COMPACTOS
+   ============================================ */
+.btn-primary {
+    background: linear-gradient(135deg, var(--accent), #5a52d5);
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    margin-top: 4px;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 18px rgba(108, 99, 255, 0.4);
+    background: linear-gradient(135deg, var(--accent-hover), var(--accent));
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}
+
+/* ============================================
+   RESULTADOS - MÁS COMPACTOS
+   ============================================ */
+.result {
+    margin-top: 12px;
+    padding: 12px 14px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    font-family: 'Courier New', monospace;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    border-left: 3px solid var(--accent);
+    min-height: 42px;
+    animation: fadeIn 0.3s ease-out;
+    transition: all 0.3s ease;
+}
+
+body.light-mode .result {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+.result .placeholder {
+    color: var(--text-secondary);
+    opacity: 0.5;
+}
+
+.result .highlight {
+    color: var(--accent);
+    font-weight: bold;
+}
+
+.result .success {
+    color: var(--success);
+}
+
+.result .danger {
+    color: var(--danger);
+}
+
+.result .data-row {
+    padding: 2px 0;
+    font-size: 0.8rem;
+}
+
+/* ============================================
+   USUARIOS REGISTRADOS - MÁS COMPACTOS
+   ============================================ */
+.users-section {
+    background: var(--bg-header);
+    border-radius: var(--border-radius);
+    padding: 18px 20px;
+    border: 1px solid var(--border-color);
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.users-section h2 {
+    font-size: 1.2rem;
+    color: var(--text-title);
+    margin-bottom: 12px;
+}
+
+.users-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 8px;
+}
+
+.user-card {
+    background: var(--bg-card);
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.user-card:hover {
+    border-color: var(--accent);
+    transform: translateX(3px);
+}
+
+.user-card .name {
+    color: var(--text-title);
+    font-weight: 500;
+    font-size: 0.85rem;
+}
+
+.user-card .method {
+    font-size: 0.6rem;
+    padding: 2px 10px;
+    border-radius: 10px;
+    background: rgba(108, 99, 255, 0.15);
+    color: var(--accent);
+}
+
+.empty-message {
+    color: var(--text-secondary);
+    text-align: center;
+    padding: 20px;
+    grid-column: 1 / -1;
+    opacity: 0.6;
+    font-size: 0.9rem;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+footer {
+    text-align: center;
+    padding: 14px;
+    margin-top: 20px;
+    color: var(--text-secondary);
+    border-top: 1px solid var(--border-color);
+    font-size: 0.8rem;
+    width: 100%;
+}
+
+/* ============================================
+   ANIMACIONES
+   ============================================ */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+/* Tablets y pantallas medianas */
+@media (max-width: 1024px) {
+    .forms-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    header {
+        padding: 14px 18px;
+    }
+
+    .header-top h1 {
+        font-size: 1.3rem;
+    }
+
+    header p {
+        font-size: 0.8rem;
+    }
+
+    .forms-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .form-card {
+        padding: 14px 16px;
+    }
+
+    .users-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .scroll-top {
+        width: 38px;
+        height: 38px;
+        font-size: 1rem;
+        bottom: 15px;
+        right: 15px;
+    }
+
+    .theme-btn {
+        font-size: 1rem;
+        padding: 5px 10px;
+        min-width: 36px;
+        min-height: 36px;
+    }
+
+    .header-top {
+        gap: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 6px;
+    }
+
+    header {
+        padding: 12px 14px;
+    }
+
+    .header-top h1 {
+        font-size: 1.1rem;
+    }
+
+    header p {
+        font-size: 0.75rem;
+    }
+
+    .form-card {
+        padding: 12px 14px;
+    }
+
+    .card-header h2 {
+        font-size: 0.95rem;
+    }
+
+    .card-desc {
+        font-size: 0.7rem;
+    }
+
+    .btn-primary {
+        padding: 8px 12px;
+        font-size: 0.8rem;
+    }
+
+    .result {
+        font-size: 0.7rem;
+        padding: 10px 12px;
+        min-height: 35px;
+    }
+
+    .result .data-row {
+        font-size: 0.7rem;
+    }
+
+    .users-section {
+        padding: 14px 16px;
+    }
+
+    .users-section h2 {
+        font-size: 1rem;
+    }
+
+    .user-card {
+        padding: 8px 12px;
+    }
+
+    .user-card .name {
+        font-size: 0.8rem;
+    }
+
+    .scroll-top {
+        width: 34px;
+        height: 34px;
+        font-size: 0.9rem;
+        bottom: 10px;
+        right: 10px;
+    }
+
+    .theme-btn {
+        font-size: 0.9rem;
+        padding: 4px 8px;
+        min-width: 32px;
+        min-height: 32px;
+    }
+
+    footer {
+        font-size: 0.7rem;
+        padding: 10px;
+    }
+}
+
+/* ============================================
+   SCROLLBAR
+   ============================================ */
+::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--accent);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent-hover);
+}

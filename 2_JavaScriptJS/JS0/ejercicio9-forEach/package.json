@@ -1,0 +1,11 @@
+{
+  "name": "ejercicio9-foreach",
+  "version": "1.0.0",
+  "description": "Método forEach() - Itera sobre cada elemento del array",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC"
+}

@@ -1,0 +1,478 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100vh;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #0a0a0a;
+    color: #e0e0e0;
+    padding: 15px;
+    transition: background 0.3s ease, color 0.3s ease;
+    width: 100%;
+}
+
+/* ===== MODO CLARO ===== */
+body.light-mode {
+    background: #f0f0f0;
+    color: #1a1a1a;
+}
+
+body.light-mode header {
+    background: #ffffff !important;
+    border-color: rgba(0, 0, 0, 0.1) !important;
+}
+
+body.light-mode .exercise-item {
+    background: rgba(0, 0, 0, 0.03) !important;
+}
+
+body.light-mode .result {
+    background: rgba(0, 0, 0, 0.05) !important;
+}
+
+body.light-mode .array-display {
+    background: rgba(0, 0, 0, 0.05) !important;
+}
+
+body.light-mode input {
+    background: #e8e8e8 !important;
+    color: #1a1a1a !important;
+    border-color: rgba(0, 0, 0, 0.1) !important;
+}
+
+body.light-mode .theme-btn {
+    background: #ffffff !important;
+    border-color: rgba(0, 0, 0, 0.1) !important;
+    color: #1a1a1a !important;
+}
+
+body.light-mode footer {
+    border-top-color: rgba(0, 0, 0, 0.1) !important;
+}
+
+body.light-mode .back {
+    color: #555 !important;
+    border-color: rgba(0, 0, 0, 0.1) !important;
+}
+
+body.light-mode .back:hover {
+    color: #ff4081 !important;
+    border-color: #ff4081 !important;
+}
+
+/* ===== CONTENEDOR ===== */
+.container {
+    max-width: 100%;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: #1a1a1a;
+    padding: 20px 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(255, 64, 129, 0.2);
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.back {
+    color: #b0b0b0;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.back:hover {
+    color: #ff4081;
+    border-color: #ff4081;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    background: linear-gradient(135deg, #ff4081, #ff80ab, #ff4081);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin: 5px 0;
+}
+
+header p {
+    color: #b0b0b0;
+    font-size: 1rem;
+    margin-top: 3px;
+}
+
+/* ===== BOTÓN DE TEMA ===== */
+.theme-btn {
+    background: #1a1a1a;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    color: #e0e0e0;
+    font-size: 1.3rem;
+    padding: 8px 14px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    min-width: 48px;
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.theme-btn:hover {
+    transform: scale(1.1);
+    border-color: #ff4081;
+    box-shadow: 0 0 20px rgba(255, 64, 129, 0.3);
+}
+
+/* ===== BOTÓN SCROLL ===== */
+.scroll-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #ff4081;
+    color: white;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(255, 64, 129, 0.5);
+    transition: all 0.3s ease;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+}
+
+.scroll-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.scroll-top:hover {
+    transform: translateY(-3px) scale(1.1);
+    box-shadow: 0 6px 30px rgba(255, 64, 129, 0.7);
+}
+
+/* ============================================
+   EJERCICIOS - CARDS EN HORIZONTAL
+   ============================================ */
+main {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+.exercise-item {
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-left: 4px solid #ff4081;
+    transition: all 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.exercise-item:hover {
+    transform: translateY(-4px);
+    border-color: #ff4081;
+    box-shadow: 0 8px 30px rgba(255, 64, 129, 0.15);
+}
+
+.exercise-item h3 {
+    font-size: 1.1rem;
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+.exercise-item .description {
+    color: #b0b0b0;
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+}
+
+/* ===== INPUTS ===== */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+}
+
+.input-group input {
+    padding: 10px 14px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    background: #3d3d3d;
+    color: #e0e0e0;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #ff4081;
+    box-shadow: 0 0 0 3px rgba(255, 64, 129, 0.2);
+}
+
+.input-group input::placeholder {
+    color: #888;
+}
+
+.array-display {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-family: 'Courier New', monospace;
+    font-size: 0.95rem;
+    color: #b0b0b0;
+    width: 100%;
+}
+
+.array-display span:last-child {
+    color: #ff4081;
+    font-weight: bold;
+}
+
+/* ===== BOTONES ===== */
+button {
+    background: linear-gradient(135deg, #ff4081, #c2185b);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 20px rgba(255, 64, 129, 0.4);
+    background: linear-gradient(135deg, #ff80ab, #ff4081);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+.btn-reset {
+    background: linear-gradient(135deg, #666, #444);
+}
+
+.btn-reset:hover {
+    background: linear-gradient(135deg, #888, #666);
+    box-shadow: 0 4px 20px rgba(100, 100, 100, 0.4);
+}
+
+/* ===== RESULTADOS ===== */
+.result {
+    margin-top: 12px;
+    padding: 12px 14px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 6px;
+    font-family: 'Courier New', monospace;
+    font-size: 0.9rem;
+    color: #b0b0b0;
+    border-left: 3px solid #ff4081;
+    min-height: 45px;
+    word-break: break-all;
+    animation: fadeIn 0.3s ease-out;
+    width: 100%;
+}
+
+.result .highlight {
+    color: #ff4081;
+    font-weight: bold;
+}
+
+.result .success {
+    color: #4caf50;
+}
+
+.result .danger {
+    color: #ff6b6b;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    color: #b0b0b0;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    font-size: 0.9rem;
+    width: 100%;
+}
+
+/* ===== ANIMACIONES ===== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 992px) {
+    main {
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    header {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    main {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .exercise-item {
+        padding: 15px;
+    }
+
+    button {
+        padding: 10px 16px;
+        font-size: 0.9rem;
+    }
+
+    .result {
+        font-size: 0.85rem;
+        padding: 10px;
+    }
+
+    .scroll-top {
+        width: 42px;
+        height: 42px;
+        font-size: 1.2rem;
+        bottom: 15px;
+        right: 15px;
+    }
+
+    .theme-btn {
+        font-size: 1.1rem;
+        padding: 6px 10px;
+        min-width: 40px;
+        min-height: 40px;
+    }
+
+    .back {
+        font-size: 0.8rem;
+        padding: 4px 10px;
+    }
+
+    .header-top {
+        gap: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 5px;
+    }
+
+    header h1 {
+        font-size: 1.3rem;
+    }
+
+    .exercise-item h3 {
+        font-size: 0.95rem;
+    }
+
+    button {
+        font-size: 0.8rem;
+        padding: 8px 12px;
+    }
+
+    .result {
+        font-size: 0.75rem;
+        padding: 8px;
+    }
+
+    .scroll-top {
+        width: 38px;
+        height: 38px;
+        font-size: 1rem;
+        bottom: 10px;
+        right: 10px;
+    }
+
+    .theme-btn {
+        font-size: 1rem;
+        padding: 4px 8px;
+        min-width: 36px;
+        min-height: 36px;
+    }
+}
+
+/* ============================================
+   SCROLLBAR
+   ============================================ */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #ff4081;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #ff80ab;
+}

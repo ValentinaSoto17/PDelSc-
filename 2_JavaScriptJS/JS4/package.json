@@ -1,0 +1,14 @@
+{
+  "name": "js4",
+  "version": "1.0.0",
+  "description": "Aplicación para obtener usuarios con Fetch y Axios",
+  "main": "index.html",
+  "scripts": {
+    "start": "json-server --watch db.json --port 3000",
+    "dev": "json-server --watch db.json --port 3000 --delay 500",
+    "server": "live-server --port=5500"
+  },
+  "keywords": ["fetch", "axios", "api", "javascript"],
+  "author": "Tu Nombre",
+  "license": "ISC"
+}

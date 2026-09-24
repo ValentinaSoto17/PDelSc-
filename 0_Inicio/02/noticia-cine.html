@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>InfoActualiza - Rooster: Steve Carell en nueva serie</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .articulo-titulo{font-family:'Playfair Display',serif;font-size:clamp(24px,4vw,42px);font-weight:900;line-height:1.2;margin-bottom:16px;color:var(--ink)}
+        .articulo-meta{font-family:'DM Sans',sans-serif;font-size:12px;color:var(--gray);margin-bottom:24px;display:flex;gap:20px;flex-wrap:wrap;border-bottom:1px solid var(--rule);padding-bottom:16px}
+        .articulo-img{width:100%;max-height:480px;object-fit:cover;margin-bottom:28px;display:block}
+        .articulo-cuerpo p{font-family:'Source Serif 4',serif;font-size:17px;line-height:1.85;color:#2a2a2a;margin-bottom:22px}
+        .volver-btn{display:inline-flex;align-items:center;gap:6px;font-family:'DM Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--accent);text-decoration:none}
+        .volver-btn:hover{text-decoration:underline;color:var(--accent)}
+        .separador{border:none;border-top:1px solid var(--rule);margin:28px 0}
+        .breadcrumb{font-family:'DM Sans',sans-serif;font-size:12px;background:transparent;padding:0;margin-bottom:20px}
+        .breadcrumb-item a{color:var(--accent);text-decoration:none}
+        @media(max-width:575px){.articulo-cuerpo p{font-size:15px}.articulo-img{max-height:240px}}
+    </style>
+</head>
+<body>
+<div class="topbar">
+    <div class="container d-flex justify-content-between align-items-center">
+        <span>Marzo 2026</span>
+    </div>
+</div>
+<div class="masthead">
+    <div class="container">
+        <a href="index.html" style="text-decoration:none;color:inherit;">
+            <div class="masthead-title">📰 InfoActualiza</div>
+        </a>
+        <div class="masthead-tagline">Noticias actuales en un solo lugar</div>
+        <div class="masthead-meta">Mar del Plata · Edición Digital · Año 2026</div>
+    </div>
+</div>
+
+<main class="container py-4">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+                    <li class="breadcrumb-item active">Cine y TV</li>
+                </ol>
+            </nav>
+            <span class="cat-badge d-inline-block mb-3">🎬 Cine & TV</span>
+            <h1 class="articulo-titulo">🎬 Rooster: Steve Carell emparcha con talento y humor los baches de una comedia despareja</h1>
+            <div class="articulo-meta">
+                <span>📅 26 de marzo de 2026</span>
+                <span>✍️ Redacción InfoActualiza</span>
+            </div>
+            <img src="imagenes/rooster-serie-steve-carell.webp" alt="Cine y TV" class="articulo-img">
+            <div class="articulo-cuerpo">
+<p>Steve Carell regresa a la pantalla chica con Rooster, la nueva serie del creador de Ted Lasso. El talentoso comediante protagoniza esta producción que mezcla humor absurdo con momentos de profunda emotividad, y que ya está disponible en las principales plataformas de streaming.</p>
+<p>La serie, de ocho episodios, sigue la historia de un ejecutivo de mediana edad que pierde su trabajo y se ve obligado a reinventarse en un mundo que ya no reconoce. Las críticas especializadas destacaron las actuaciones como el punto más alto de la producción, especialmente el trabajo de Carell en los momentos más dramáticos.</p>
+<p>Sin embargo, algunos reseñistas señalaron que el ritmo narrativo es irregular, con episodios muy sólidos alternados con otros que pierden el foco. "Carell salva la serie incluso en sus momentos más flojos", coincidieron varios medios especializados en sus análisis.</p>
+<p>A pesar de los altibajos en el guion, la serie logró posicionarse rápidamente entre los contenidos más vistos de la semana en varios países de habla hispana, impulsada por el carisma de su protagonista y la nostalgia de quienes lo siguen desde The Office.</p>
+            </div>
+            <hr class="separador">
+            <a href="index.html" class="volver-btn">← Volver al inicio</a>
+        </div>
+    </div>
+</main>
+<footer>
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="footer-title">📰 InfoActualiza</div>
+                <p>Noticias actuales en un solo lugar. Periodismo digital desde Mar del Plata para todo el país.</p>
+            </div>
+            <div class="col-md-4">
+                <h6 class="footer-section-heading">Secciones</h6>
+                <div class="footer-links d-flex flex-wrap gap-2">
+                    <a href="index.html">Inicio</a>
+                    <a href="index.html#politica">Política</a>
+                    <a href="index.html#deportes">Deportes</a>
+                    <a href="index.html#economia">Economía</a>
+                    <a href="index.html#clima">Clima</a>
+                    <a href="index.html#espectaculos">Espectáculos</a>
+                    <a href="index.html#sociedad">Sociedad</a>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <h6 class="footer-section-heading">Contacto</h6>
+                <p>📧 redaccion@infoactualiza.com.ar<br>📍 Mar del Plata, Buenos Aires, Argentina</p>
+            </div>
+        </div>
+        <div class="footer-copy">© 2026 InfoActualiza · Todos los derechos reservados</div>
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

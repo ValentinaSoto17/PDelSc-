@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>slice() - Ejercicio 6</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <button id="scrollTopBtn" class="scroll-top" onclick="scrollToTop()">⬆</button>
+
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <a href="../index.html" class="back">← Volver al menú</a>
+                <button id="themeToggle" class="theme-btn" onclick="toggleTheme()">🌙</button>
+            </div>
+            <h1>6. slice()</h1>
+            <p>Crea una copia parcial de un array sin modificarlo</p>
+        </header>
+
+        <main>
+            <div class="exercise-item">
+                <h3>Copiar primeros 3</h3>
+                <p class="description">Copia los primeros 3 elementos de un array de números</p>
+                <div class="input-group">
+                    <div class="array-display">
+                        <span>Array original: </span>
+                        <span id="numerosSliceDisplay">[5, 10, 15, 20, 25, 30]</span>
+                    </div>
+                    <button onclick="copiarPrimeros()">Copiar</button>
+                </div>
+                <div class="result" id="result-1"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3>Copiar películas</h3>
+                <p class="description">Crea una copia parcial desde la posición 2 hasta la 4</p>
+                <div class="input-group">
+                    <div class="array-display">
+                        <span>Películas: </span>
+                        <span id="peliculasDisplay">[Inception, The Matrix, Interstellar, Gladiator, Titanic]</span>
+                    </div>
+                    <button onclick="copiarPeliculas()">Copiar</button>
+                </div>
+                <div class="result" id="result-2"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3>Últimos 3 elementos</h3>
+                <p class="description">Crea un array nuevo con los últimos 3 elementos</p>
+                <div class="input-group">
+                    <div class="array-display">
+                        <span>Array original: </span>
+                        <span id="ultimosDisplay">[1, 2, 3, 4, 5, 6, 7, 8]</span>
+                    </div>
+                    <button onclick="copiarUltimos()">Copiar</button>
+                </div>
+                <div class="result" id="result-3"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Ejercicio 6 - Método slice()</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="global.js"></script>
+</body>
+</html>

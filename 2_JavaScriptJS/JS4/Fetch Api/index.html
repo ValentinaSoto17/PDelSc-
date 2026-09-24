@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Usuarios - Fetch vs Axios</title>
+    
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Axios CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    
+    <!-- Nuestros estilos -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-code"></i>
+                    <span>API<span class="highlight">Users</span></span>
+                </div>
+                
+                <div class="header-controls">
+                    <!-- Selector de método API -->
+                    <div class="api-selector">
+                        <button class="api-btn active" data-api="fetch" id="btnFetch">
+                            <i class="fas fa-network-wired"></i> Fetch
+                        </button>
+                        <button class="api-btn" data-api="axios" id="btnAxios">
+                            <i class="fas fa-cloud"></i> Axios
+                        </button>
+                    </div>
+                    
+                    <!-- Botón tema oscuro/claro -->
+                    <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+        <div class="container">
+            <!-- Estadísticas -->
+            <div class="stats-grid" id="statsGrid">
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-users"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-label">Total Usuarios</span>
+                        <span class="stat-value" id="totalUsers">0</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-clock"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-label">Tiempo de carga</span>
+                        <span class="stat-value" id="loadTime">0ms</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-check-circle"></i></div>
+                    <div class="stat-info">
+                        <span class="stat-label">Estado</span>
+                        <span class="stat-value" id="statusText">Cargando...</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Título de la sección -->
+            <div class="section-header">
+                <h2 id="apiTitle">
+                    <i class="fas fa-network-wired"></i> 
+                    Usuarios con <span class="highlight">Fetch</span>
+                </h2>
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Buscar usuario..." />
+                </div>
+            </div>
+
+            <!-- Lista de usuarios -->
+            <div id="userList" class="user-list">
+                <div class="loading-spinner">
+                    <i class="fas fa-spinner fa-spin"></i>
+                    <p>Cargando usuarios...</p>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <p>
+                    <i class="fas fa-code"></i> 
+                    Datos obtenidos de 
+                    <a href="https://jsonplaceholder.typicode.com" target="_blank">
+                        JSONPlaceholder
+                    </a>
+                    • Fetch vs Axios
+                </p>
+            </footer>
+        </div>
+    </main>
+
+    <!-- Nuestros scripts -->
+    <script src="js/fetch-api.js"></script>
+    <script src="js/axios-api.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

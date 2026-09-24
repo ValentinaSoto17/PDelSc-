@@ -1,0 +1,11 @@
+{
+  "name": "ejercicio7-indexof",
+  "version": "1.0.0",
+  "description": "Método indexOf() - Encuentra la posición de un elemento",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC"
+}

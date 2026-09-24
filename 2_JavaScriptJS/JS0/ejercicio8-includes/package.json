@@ -1,0 +1,11 @@
+{
+  "name": "ejercicio8-includes",
+  "version": "1.0.0",
+  "description": "Método includes() - Verifica si un elemento existe",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC"
+}

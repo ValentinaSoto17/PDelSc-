@@ -1,0 +1,11 @@
+{
+  "name": "ejercicio3-unshift",
+  "version": "1.0.0",
+  "description": "Método unshift() - Agrega elementos al inicio del array",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC"
+}

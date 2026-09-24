@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>unshift() - Ejercicio 3</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <button id="scrollTopBtn" class="scroll-top" onclick="scrollToTop()">⬆</button>
+
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <a href="../index.html" class="back">← Volver al menú</a>
+                <button id="themeToggle" class="theme-btn" onclick="toggleTheme()">🌙</button>
+            </div>
+            <h1>3. unshift()</h1>
+            <p>Agrega uno o más elementos al inicio de un array</p>
+        </header>
+
+        <main>
+            <div class="exercise-item">
+                <h3>Agregar colores</h3>
+                <p class="description">Agrega tres colores al principio de un array vacío</p>
+                <div class="input-group">
+                    <input type="text" id="color1" placeholder="Color 1" value="Rojo">
+                    <input type="text" id="color2" placeholder="Color 2" value="Verde">
+                    <input type="text" id="color3" placeholder="Color 3" value="Azul">
+                    <button onclick="agregarColores()">Agregar Colores</button>
+                    <button onclick="resetearColores()" class="btn-reset">Resetear</button>
+                </div>
+                <div class="result" id="result-1"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3>Tarea urgente</h3>
+                <p class="description">Agrega una nueva tarea urgente al principio</p>
+                <div class="input-group">
+                    <input type="text" id="tareaUrgente" placeholder="Tarea urgente" value="Terminar proyecto">
+                    <button onclick="agregarTareaUrgente()">Agregar Tarea</button>
+                    <button onclick="resetearTareas()" class="btn-reset">Resetear</button>
+                </div>
+                <div class="result" id="result-2"></div>
+            </div>
+
+            <div class="exercise-item">
+                <h3>Usuario conectado</h3>
+                <p class="description">Inserta un usuario al principio de la lista</p>
+                <div class="input-group">
+                    <input type="text" id="nuevoUsuario" placeholder="Usuario" value="Carlos">
+                    <button onclick="agregarUsuario()">Agregar Usuario</button>
+                    <button onclick="resetearUsuarios()" class="btn-reset">Resetear</button>
+                </div>
+                <div class="result" id="result-3"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Ejercicio 3 - Método unshift()</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="global.js"></script>
+</body>
+</html>
