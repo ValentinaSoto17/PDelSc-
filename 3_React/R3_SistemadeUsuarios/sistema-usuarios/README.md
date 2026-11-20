@@ -1,4 +1,4 @@
-# 📚 Biblioteca - Sistema de Usuarios
+#  Biblioteca - Sistema de Usuarios
 
 Trabajo práctico de React que implementa un **sistema de usuarios con login, registro y roles** conectado a una base de datos MySQL.
 
@@ -7,19 +7,19 @@ Incluye **dos implementaciones** de la misma funcionalidad:
 - **Sistema A:** Navegación con **React Router** (rutas reales).
 - **Sistema B:** Navegación con **useState** (renderizado condicional, sin router).
 
-## 🎯 Características
+##  Características
 
-- ✅ Login y registro de usuarios
-- ✅ 3 roles: administrador, bibliotecario, usuario
-- ✅ Persistencia de sesión con `localStorage`
-- ✅ Rutas protegidas (Sistema A)
-- ✅ Tema claro/oscuro con persistencia
-- ✅ Validaciones con `react-hook-form`
-- ✅ Mensajes de error sin `alert` (componente `Mensaje`)
-- ✅ API REST con Express + MySQL
-- ✅ Base de datos normalizada en 3FN
+-  Login y registro de usuarios
+-  3 roles: administrador, bibliotecario, usuario
+-  Persistencia de sesión con `localStorage`
+-  Rutas protegidas (Sistema A)
+-  Tema claro/oscuro con persistencia
+-  Validaciones con `react-hook-form`
+-  Mensajes de error sin `alert` (componente `Mensaje`)
+-  API REST con Express + MySQL
+-  Base de datos normalizada en 3FN
 
-## 🛠️ Tecnologías
+##  Tecnologías
 
 ### Frontend
 - React 19
@@ -42,7 +42,7 @@ Incluye **dos implementaciones** de la misma funcionalidad:
 - Base de datos: `biblioteca_db`
 - Tabla: `usuarios`
 
-## 📂 Estructura del proyecto
+##  Estructura del proyecto
 
 ```
 sistema-usuarios/
@@ -77,7 +77,7 @@ sistema-usuarios/
 └── vite.config.js
 ```
 
-## 🚀 Cómo ejecutar el proyecto
+##  Cómo ejecutar el proyecto
 
 ### Requisitos previos
 - Node.js 18+
@@ -175,6 +175,42 @@ La tabla `usuarios` cumple con las 3 formas normales:
 - **1FN:** todos los campos son atómicos.
 - **2FN:** `id` es clave primaria simple, no hay dependencias parciales.
 - **3FN:** no hay dependencias transitivas entre campos no clave.
+
+## 🔐 Integración con OAuth 2.0 (Auth0)
+
+Como parte de la ampliación del sistema, se investigó y configuró **OAuth 2.0** usando **Auth0** como proveedor de identidad.
+
+### ¿Qué es OAuth 2.0?
+
+OAuth 2.0 es un estándar de autorización que permite a una aplicación acceder a recursos de un usuario en otro servicio (Google, GitHub, etc.) **sin compartir sus credenciales**. El usuario autoriza a nuestra app a través del proveedor, y este le devuelve un token de acceso.
+
+### Configuración realizada
+
+- **Aplicación creada en Auth0:** `R3_SistemadeUsuarios`
+- **Tipo:** Single Page Application (SPA)
+- **Proveedores sociales conectados:**
+  - ✅ GitHub
+  - ✅ Google / Gmail
+
+### Estado
+
+La configuración de Auth0 está completa con los dos proveedores sociales activos. La **integración al código del sistema** (botones "Iniciar con GitHub / Google" en el Login) quedó **pendiente de implementación** por limitaciones de tiempo del trabajo práctico.
+
+### Pendiente / próximos pasos
+
+1. Instalar `@auth0/auth0-react` en el frontend.
+2. Configurar el `Auth0Provider` en `main.jsx` con el Domain y Client ID de la app.
+3. Agregar botones "Iniciar con GitHub / Google" al componente `Login.jsx`.
+4. Al loguearse, Auth0 devuelve un perfil que se puede guardar en la base MySQL igual que un usuario tradicional.
+
+### Capturas
+
+- Configuración de Auth0 con GitHub y Google conectados.
+- Aplicación registrada como SPA.
+
+### Recursos
+
+- [¿Qué es OAuth 2.0? - Auth0](https://auth0.com/es/intro-to-iam/what-is-oauth-2)
 
 ## 👨‍💻 Autor
 

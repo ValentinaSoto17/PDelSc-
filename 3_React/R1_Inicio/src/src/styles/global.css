@@ -1,0 +1,119 @@
+/* =========================================================
+   ESTILOS GLOBALES
+   👉 Cambiá los colores de acá según el documento de diseño.
+   Todos los componentes usan estas variables, así que
+   modificándolas cambia toda la app.
+   ========================================================= */
+
+/* Modo claro (por defecto) */
+:root {
+  --color-primario: #4f46e5;     /* índigo */
+  --color-secundario: #0d9488;   /* verde azulado */
+  --color-fondo: #f4f5fb;
+  --color-superficie: #ffffff;
+  --color-texto: #1f2233;
+  --color-texto-suave: #5d6280;
+  --color-borde: #dfe2f0;
+  --sombra: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --radio: 12px;
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Modo oscuro: se activa con data-tema="oscuro" en <html> */
+[data-tema='oscuro'] {
+  --color-primario: #a5b4fc;
+  --color-secundario: #5eead4;
+  --color-fondo: #12131c;
+  --color-superficie: #1d1f2e;
+  --color-texto: #eceefa;
+  --color-texto-suave: #a3a8c3;
+  --color-borde: #2f3247;
+  --sombra: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Contenedor principal */
+.contenedor {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+  display: grid;
+  gap: 1.5rem;
+}
+
+/* Cada ejercicio va dentro de una "sección" */
+.seccion {
+  background-color: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  padding: 1.25rem;
+}
+
+.seccion h2 {
+  color: var(--color-primario);
+  margin-bottom: 1rem;
+  font-size: 1.25rem;
+}
+
+/* Botón reutilizable */
+.boton {
+  background-color: var(--color-primario);
+  color: var(--color-superficie);
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.boton:hover {
+  opacity: 0.85;
+}
+
+.boton:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Variante de botón: solo borde, sin relleno */
+.boton-secundario {
+  background-color: transparent;
+  color: var(--color-primario);
+  border: 1px solid var(--color-primario);
+}
+
+/* Input reutilizable */
+.input {
+  flex: 1;
+  padding: 0.6rem;
+  font-size: 1rem;
+  border: 1px solid var(--color-borde);
+  border-radius: 8px;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+}
+
+/* RESPONSIVO: en pantallas grandes, 2 columnas */
+@media (min-width: 768px) {
+  .contenedor {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Las secciones marcadas como "ancha" ocupan las 2 columnas */
+  .seccion.ancha {
+    grid-column: 1 / -1;
+  }
+}

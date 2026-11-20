@@ -1,3 +1,4 @@
+// src/main.jsx
 import React, { useState, useEffect } from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
@@ -7,7 +8,7 @@ import AppRouter from './router/AppRouter';
 import AppUseState from './AppUseState';
 
 function App() {
-  const [modo, setModo] = useState('router'); // 'router' | 'useState'
+  const [modo, setModo] = useState('router');
   const [tema, setTema] = useState(() => {
     return localStorage.getItem('biblio_theme') || 'light';
   });

@@ -33,7 +33,7 @@ const TaskList = ({ tasks }) => {
             <div className="task-meta">
               <span className="task-date">
                 <FontAwesomeIcon icon={faCalendar} />
-                {new Date(task.creationDate).toLocaleDateString('es-ES', {
+                {new Date(task.creationDate + 'T00:00:00').toLocaleDateString('es-ES', {
                   year: 'numeric',
                   month: 'long',
                   day: 'numeric'

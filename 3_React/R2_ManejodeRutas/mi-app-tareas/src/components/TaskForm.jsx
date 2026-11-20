@@ -56,7 +56,7 @@ const TaskForm = ({ tasks, setTasks }) => {
     const newTask = {
       id: tasks.length > 0 ? Math.max(...tasks.map(t => t.id)) + 1 : 1,
       ...formData,
-      creationDate: new Date().toISOString().split('T')[0],
+      creationDate: new Date().toLocaleDateString('en-CA'), // AAAA-MM-DD en hora local
     };
 
     setTasks([...tasks, newTask]);

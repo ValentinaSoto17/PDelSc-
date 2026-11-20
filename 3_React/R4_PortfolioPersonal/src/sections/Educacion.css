@@ -1,0 +1,177 @@
+/* src/sections/Educacion.css */
+
+.educacion {
+  background: var(--bg-alt);
+}
+
+.educacion__timeline {
+  position: relative;
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+/* Línea vertical central */
+.educacion__timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  background: linear-gradient(
+    180deg,
+    var(--lila) 0%,
+    var(--rosa) 33%,
+    var(--menta) 66%,
+    var(--durazno) 100%
+  );
+  opacity: 0.4;
+  border-radius: var(--radius-full);
+}
+
+/* Item */
+.timeline-item {
+  position: relative;
+  width: 50%;
+  padding: 0 40px 40px 0;
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Alternar izquierda/derecha */
+.timeline-item:nth-child(even) {
+  margin-left: 50%;
+  padding: 0 0 40px 40px;
+  justify-content: flex-start;
+}
+
+/* Punto en la línea */
+.timeline-item__punto {
+  position: absolute;
+  top: 20px;
+  right: -8px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 3px solid var(--bg-alt);
+  z-index: 1;
+  box-shadow: 0 0 0 2px currentColor;
+}
+
+.timeline-item:nth-child(even) .timeline-item__punto {
+  right: auto;
+  left: -8px;
+}
+
+.timeline-item--lila .timeline-item__punto { background: var(--lila); color: var(--lila); }
+.timeline-item--menta .timeline-item__punto { background: var(--menta); color: var(--menta); }
+.timeline-item--rosa .timeline-item__punto { background: var(--rosa); color: var(--rosa); }
+.timeline-item--durazno .timeline-item__punto { background: var(--durazno); color: var(--durazno); }
+
+/* Contenido */
+.timeline-item__contenido {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 22px 24px;
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition);
+  max-width: 340px;
+  position: relative;
+}
+
+.timeline-item__contenido::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+}
+
+.timeline-item--lila .timeline-item__contenido::before { background: var(--lila); }
+.timeline-item--menta .timeline-item__contenido::before { background: var(--menta); }
+.timeline-item--rosa .timeline-item__contenido::before { background: var(--rosa); }
+.timeline-item--durazno .timeline-item__contenido::before { background: var(--durazno); }
+
+.timeline-item__contenido:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+  border-color: transparent;
+}
+
+.timeline-item__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  gap: 12px;
+}
+
+.timeline-item__anio {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--coral);
+  letter-spacing: 0.5px;
+}
+
+.timeline-item__estado {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 3px 10px;
+  background: var(--lila-soft);
+  color: var(--text);
+  border-radius: var(--radius-full);
+}
+
+.timeline-item__titulo {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 4px;
+  line-height: 1.3;
+}
+
+.timeline-item__institucion {
+  font-size: 0.82rem;
+  color: var(--text-light);
+  margin-bottom: 10px;
+  font-style: italic;
+}
+
+.timeline-item__descripcion {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+/* Mobile: timeline simple a la izquierda */
+@media (max-width: 768px) {
+  .educacion__timeline::before {
+    left: 20px;
+  }
+
+  .timeline-item,
+  .timeline-item:nth-child(even) {
+    width: 100%;
+    margin-left: 0;
+    padding: 0 0 30px 50px;
+    justify-content: flex-start;
+  }
+
+  .timeline-item__punto,
+  .timeline-item:nth-child(even) .timeline-item__punto {
+    left: 12px;
+    right: auto;
+  }
+
+  .timeline-item__contenido {
+    max-width: 100%;
+  }
+}

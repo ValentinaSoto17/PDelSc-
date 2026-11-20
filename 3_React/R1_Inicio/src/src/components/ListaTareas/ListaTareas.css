@@ -1,0 +1,48 @@
+.lista-form {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.lista-resumen {
+  margin: 0.75rem 0;
+  color: var(--color-texto-suave);
+  font-size: 0.9rem;
+}
+
+.lista-tareas ul {
+  list-style: none;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.tarea {
+  padding: 0.6rem 0.8rem;
+  background-color: var(--color-fondo);
+  border: 1px solid var(--color-borde);
+  border-left: 4px solid var(--color-secundario);
+  border-radius: 8px;
+}
+
+.tarea label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  cursor: pointer;
+}
+
+.tarea input {
+  accent-color: var(--color-primario);
+  width: 18px;
+  height: 18px;
+}
+
+/* Tarea completada: tachada y más clara */
+.tarea.completada {
+  opacity: 0.6;
+  border-left-color: var(--color-borde);
+}
+
+.tarea.completada label {
+  text-decoration: line-through;
+}

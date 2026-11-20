@@ -4,7 +4,7 @@ import Layout from './components/Layout';
 import TaskList from './components/TaskList';
 import TaskDetail from './components/TaskDetail';
 import TaskForm from './components/TaskForm';
-import { initialTasks } from './data/tasksData';
+import { initialTasks } from './tasksData';
 import './App.css';
 
 function App() {
@@ -37,19 +37,20 @@ function App() {
 
   return (
     <Router>
-      <Layout isDarkMode={isDarkMode} toggleTheme={toggleTheme}>
-        <Routes>
+      <Routes>
+        {/* Layout es la ruta padre: sus hijas se muestran en el <Outlet /> */}
+        <Route element={<Layout isDarkMode={isDarkMode} toggleTheme={toggleTheme} />}>
           <Route path="/" element={<TaskList tasks={tasks} />} />
-          <Route 
-            path="/tarea/:id" 
-            element={<TaskDetail tasks={tasks} setTasks={setTasks} />} 
+          <Route
+            path="/tarea/:id"
+            element={<TaskDetail tasks={tasks} setTasks={setTasks} />}
           />
-          <Route 
-            path="/crear" 
-            element={<TaskForm tasks={tasks} setTasks={setTasks} />} 
+          <Route
+            path="/crear"
+            element={<TaskForm tasks={tasks} setTasks={setTasks} />}
           />
-        </Routes>
-      </Layout>
+        </Route>
+      </Routes>
     </Router>
   );
 }

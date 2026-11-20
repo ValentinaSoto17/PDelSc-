@@ -111,6 +111,11 @@
 .text-center { text-align: center; }
 .text-muted { color: var(--text-muted); }
 
+/* Compensar el navbar fijo */
+section[id] {
+  scroll-margin-top: 80px;
+}
+
 @media (max-width: 768px) {
   .section {
     padding: 60px 0;

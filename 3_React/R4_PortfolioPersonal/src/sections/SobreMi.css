@@ -1,0 +1,115 @@
+/* src/sections/SobreMi.css */
+
+.sobre-mi {
+  background: var(--bg);
+}
+
+.sobre-mi__grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+  align-items: center;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Foto */
+.sobre-mi__foto-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 380px;
+  margin: 0 auto;
+}
+
+.sobre-mi__foto-decoracion {
+  position: absolute;
+  inset: -16px;
+  border: 2px solid var(--lila);
+  border-radius: var(--radius-lg);
+  transform: rotate(-4deg);
+  z-index: 0;
+  opacity: 0.6;
+}
+
+.sobre-mi__foto {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  z-index: 1;
+  transition: transform var(--transition);
+}
+
+.sobre-mi__foto:hover {
+  transform: scale(1.02);
+}
+
+/* Texto */
+.sobre-mi__texto p {
+  color: var(--text-muted);
+  font-size: 1.02rem;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+.sobre-mi__texto strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.sobre-mi__texto em {
+  color: var(--coral);
+  font-style: italic;
+}
+
+.sobre-mi__intro {
+  font-size: 1.15rem !important;
+  color: var(--text) !important;
+  font-weight: 500;
+}
+
+/* Datos rápidos */
+.sobre-mi__datos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.sobre-mi__dato {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  font-size: 0.88rem;
+  color: var(--text);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition);
+}
+
+.sobre-mi__dato:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+  border-color: var(--lila);
+}
+
+.sobre-mi__dato-icono {
+  font-size: 1.1rem;
+}
+
+/* Mobile */
+@media (max-width: 900px) {
+  .sobre-mi__grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .sobre-mi__foto-wrapper {
+    max-width: 280px;
+  }
+}

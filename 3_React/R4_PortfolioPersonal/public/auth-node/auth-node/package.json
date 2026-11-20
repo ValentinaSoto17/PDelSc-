@@ -1,0 +1,17 @@
+{
+  "name": "sistema-autenticacion-node",
+  "version": "1.0.0",
+  "description": "Sistema de autenticación de usuarios básico con Node.js, Express, clases, eventos, Fetch y Axios",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["nodejs", "express", "autenticacion", "login"],
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.0",
+    "express": "^4.21.0"
+  }
+}

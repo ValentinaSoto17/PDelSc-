@@ -1,0 +1,160 @@
+/* src/sections/Proyectos.css */
+
+.proyectos {
+  background: var(--bg);
+}
+
+/* Filtros */
+.proyectos__filtros {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 48px;
+}
+
+.proyectos__filtro {
+  padding: 10px 22px;
+  background: var(--bg-card);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-full);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.proyectos__filtro:hover {
+  border-color: var(--lila);
+  color: var(--text);
+  transform: translateY(-2px);
+}
+
+.proyectos__filtro--activo {
+  background: var(--coral);
+  border-color: var(--coral);
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(231, 76, 60, 0.3);
+}
+
+/* Grid */
+.proyectos__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Card */
+.proyecto-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px 26px;
+  transition: all var(--transition);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.proyecto-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+}
+
+.proyecto-card--lila::before { background: var(--lila); }
+.proyecto-card--menta::before { background: var(--menta); }
+.proyecto-card--rosa::before { background: var(--rosa); }
+.proyecto-card--durazno::before { background: var(--durazno); }
+
+.proyecto-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+  border-color: transparent;
+}
+
+.proyecto-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.proyecto-card__emoji {
+  font-size: 2.4rem;
+  transition: transform var(--transition);
+  display: inline-block;
+}
+
+.proyecto-card:hover .proyecto-card__emoji {
+  transform: scale(1.15) rotate(-8deg);
+}
+
+.proyecto-card__estado {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 4px 10px;
+  background: var(--lila-soft);
+  color: var(--text);
+  border-radius: var(--radius-full);
+}
+
+.proyecto-card__titulo {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 10px;
+}
+
+.proyecto-card__descripcion {
+  font-size: 0.94rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+  margin-bottom: 18px;
+  flex-grow: 1;
+}
+
+.proyecto-card__tecnologias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.proyecto-card__chip {
+  font-size: 0.75rem;
+  padding: 5px 12px;
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.proyectos__vacio {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 1rem;
+  padding: 40px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .proyectos__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .proyectos__filtro {
+    padding: 8px 16px;
+    font-size: 0.82rem;
+  }
+}

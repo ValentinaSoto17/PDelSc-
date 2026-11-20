@@ -6,8 +6,7 @@ import {
   faCircle, 
   faCalendar,
   faArrowLeft,
-  faTrash,
-  faEdit
+  faTrash
 } from '@fortawesome/free-solid-svg-icons';
 import './TaskDetail.css';
 
@@ -82,12 +81,10 @@ const TaskDetail = ({ tasks, setTasks }) => {
           <span className="meta-item">
             <FontAwesomeIcon icon={faCalendar} />
             <span>
-              Creada: {new Date(task.creationDate).toLocaleDateString('es-ES', {
+              Creada: {new Date(task.creationDate + 'T00:00:00').toLocaleDateString('es-ES', {
                 year: 'numeric',
                 month: 'long',
-                day: 'numeric',
-                hour: '2-digit',
-                minute: '2-digit'
+                day: 'numeric'
               })}
             </span>
           </span>

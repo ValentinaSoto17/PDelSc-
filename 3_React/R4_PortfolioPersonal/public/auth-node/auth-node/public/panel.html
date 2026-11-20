@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AuthNode · Panel</title>
+  <link rel="stylesheet" href="/css/estilos.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔐</text></svg>">
+</head>
+<body>
+  <div class="cargando-pantalla" id="pantallaCarga"><span class="giro"></span></div>
+
+  <div class="app">
+    <!-- Barra lateral -->
+    <aside class="lateral" id="lateral">
+      <div class="marca">
+        <div class="marca__logo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+        </div>
+        AuthNode
+      </div>
+
+      <nav class="menu" id="menu">
+        <span class="menu__titulo">Principal</span>
+        <button class="menu__item activo" data-vista="inicio">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-6h6v6"/></svg>Inicio
+        </button>
+        <button class="menu__item" data-vista="perfil">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Mi perfil
+        </button>
+        <button class="menu__item" data-vista="seguridad">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg>Seguridad
+        </button>
+        <span class="menu__titulo oculto" data-solo-admin style="margin-top:14px">Administración</span>
+        <button class="menu__item oculto" data-vista="usuarios" data-solo-admin>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.5"/><path d="M2 20a7 7 0 0 1 14 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.5a5 5 0 0 1 6 5"/></svg>Usuarios
+          <span class="menu__insignia" id="insigniaUsuarios">0</span>
+        </button>
+      </nav>
+
+      <div class="lateral__pie">
+        <div class="mini-perfil">
+          <div class="avatar" id="miniAvatar">··</div>
+          <div class="mini-perfil__datos"><b id="miniNombre">Cargando…</b><small id="miniRol">—</small></div>
+        </div>
+        <button class="boton boton--fantasma boton--bloque" id="btnSalir">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg>
+          Cerrar sesión
+        </button>
+      </div>
+    </aside>
+
+    <!-- Contenido -->
+    <main class="contenido">
+      <header class="encabezado">
+        <div>
+          <button class="boton boton--fantasma boton--chico boton-menu" id="btnMenu" style="margin-bottom:12px">☰ Menú</button>
+          <h1 id="saludo">Hola 👋</h1>
+          <p id="subtitulo">Este es el resumen de tu cuenta.</p>
+        </div>
+        <span class="reloj" id="reloj">--:--:--</span>
+      </header>
+
+      <!-- VISTA: INICIO -->
+      <section class="vista activa" id="vista-inicio">
+        <div class="grid-stats" id="gridStats"></div>
+        <div class="grid-2">
+          <div class="tarjeta">
+            <div class="tarjeta__cab">
+              <h2>Actividad reciente</h2>
+              <button class="boton boton--fantasma boton--chico" id="btnRefrescar">↻ Actualizar</button>
+            </div>
+            <ul class="linea-tiempo" id="listaActividad"></ul>
+          </div>
+          <div class="tarjeta">
+            <div class="tarjeta__cab"><h2 id="tituloLateral">Tus últimos accesos</h2></div>
+            <div id="panelLateral"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VISTA: PERFIL -->
+      <section class="vista" id="vista-perfil">
+        <div class="grid-2">
+          <div class="tarjeta">
+            <div class="perfil-cab">
+              <div class="avatar avatar--grande" id="perfilAvatar">··</div>
+              <div>
+                <h3 id="perfilNombre">—</h3>
+                <div id="perfilEtiquetas" style="display:flex;gap:6px;margin-top:6px"></div>
+              </div>
+            </div>
+            <dl class="datos-lista" id="perfilDatos"></dl>
+          </div>
+          <div class="tarjeta">
+            <div class="tarjeta__cab"><h2>Editar perfil</h2></div>
+            <form class="formulario" id="formNombre" novalidate>
+              <div class="campo">
+                <label for="nuevoNombre">Nombre completo</label>
+                <input class="entrada entrada--simple" id="nuevoNombre" name="nombre" required>
+                <span class="campo__error" id="errorNombre"></span>
+              </div>
+              <button class="boton boton--primario" type="submit">Guardar cambios</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- VISTA: SEGURIDAD -->
+      <section class="vista" id="vista-seguridad">
+        <div class="tarjeta formulario-ancho">
+          <div class="tarjeta__cab">
+            <h2>Cambiar contraseña</h2>
+            <small>Se cerrarán tus otras sesiones</small>
+          </div>
+          <form class="formulario" id="formPassword" novalidate>
+            <div class="campo">
+              <label for="passActual">Contraseña actual</label>
+              <div class="campo__control">
+                <input class="entrada entrada--simple" type="password" id="passActual" name="actual" autocomplete="current-password" required>
+                <button type="button" class="boton-ojo" data-ojo="passActual" aria-label="Mostrar"></button>
+              </div>
+            </div>
+            <div class="campo">
+              <label for="passNueva">Nueva contraseña</label>
+              <div class="campo__control">
+                <input class="entrada entrada--simple" type="password" id="passNueva" name="nueva" autocomplete="new-password" required>
+                <button type="button" class="boton-ojo" data-ojo="passNueva" aria-label="Mostrar"></button>
+              </div>
+              <div class="fortaleza">
+                <div class="fortaleza__barra"><div class="fortaleza__relleno" id="barraFortaleza"></div></div>
+                <div class="fortaleza__texto"><span>Fortaleza</span><b id="textoFortaleza">—</b></div>
+              </div>
+            </div>
+            <div class="campo">
+              <label for="passConfirmar">Confirmar nueva contraseña</label>
+              <input class="entrada entrada--simple" type="password" id="passConfirmar" name="confirmar" autocomplete="new-password" required>
+            </div>
+            <button class="boton boton--primario" type="submit">Actualizar contraseña</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- VISTA: USUARIOS (ADMIN) -->
+      <section class="vista" id="vista-usuarios">
+        <div class="tarjeta">
+          <div class="tarjeta__cab">
+            <h2>Gestión de usuarios <small id="contadorUsuarios"></small></h2>
+            <div class="herramientas">
+              <div class="buscador">
+                <span class="campo__icono"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span>
+                <input class="entrada" id="buscarUsuario" placeholder="Buscar por nombre o correo…">
+              </div>
+              <select class="selector" id="ordenUsuarios">
+                <option value="recientes">Más recientes</option>
+                <option value="nombre">Nombre (A-Z)</option>
+                <option value="acceso">Último acceso</option>
+              </select>
+            </div>
+          </div>
+          <div class="tabla-envoltura">
+            <table class="tabla">
+              <thead>
+                <tr><th>Usuario</th><th>Rol</th><th>Estado</th><th>Registro</th><th>Último acceso</th><th style="text-align:right">Acciones</th></tr>
+              </thead>
+              <tbody id="tablaUsuarios"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="toasts" id="toasts"></div>
+
+  <script src="/vendor/axios/axios.min.js"></script>
+  <script type="module" src="/js/panel.js"></script>
+</body>
+</html>
