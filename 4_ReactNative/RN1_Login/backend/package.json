@@ -1,0 +1,26 @@
+{
+  "name": "rn1-login-backend",
+  "version": "1.0.0",
+  "description": "API para RN1_Login",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "express",
+    "mysql",
+    "login"
+  ],
+  "author": "Valentina Soto",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "mysql2": "^3.24.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
